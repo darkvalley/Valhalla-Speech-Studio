@@ -1,0 +1,4373 @@
+{
+  "name": "Valhalla Speech Studio Library v2.2 · Hand-Inked",
+  "version": "2.2",
+  "schema": "the_empire_lettering_library_v2",
+  "coordinate_system": "width1000",
+  "policy": "Original hand-ink vectors, independent fill transparency; legacy vector preset IDs preserved. No speech raster assets.",
+  "themes": {
+    "empire": {
+      "fill": "#f6eedc",
+      "stroke": "#50352a",
+      "text": "#32251f"
+    },
+    "classic": {
+      "fill": "#ffffff",
+      "stroke": "#171717",
+      "text": "#151515"
+    }
+  },
+  "presets": [
+    {
+      "id": "speech_classic_oval",
+      "index": 1,
+      "label": "Classic Oval",
+      "kind": "speech",
+      "group": "Dialogue",
+      "family": "ellipse",
+      "shape": {
+        "base": "ellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "pointed",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Neutrale alledaagse dialoog",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_classic_round",
+      "index": 2,
+      "label": "Classic Round",
+      "kind": "speech",
+      "group": "Dialogue",
+      "family": "ellipse",
+      "shape": {
+        "base": "ellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "pointed",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 205,
+        "h": 198,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Korte directe uitspraken",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_wide_oval",
+      "index": 3,
+      "label": "Wide Oval",
+      "kind": "speech",
+      "group": "Dialogue",
+      "family": "ellipse",
+      "shape": {
+        "base": "ellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "pointed",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 420,
+        "h": 126,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Langere horizontale dialogen",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_tall_oval",
+      "index": 4,
+      "label": "Tall Oval",
+      "kind": "speech",
+      "group": "Dialogue",
+      "family": "ellipse",
+      "shape": {
+        "base": "ellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "pointed",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 225,
+        "h": 254,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Smalle of verticale composities",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_soft_rectangle",
+      "index": 5,
+      "label": "Soft Rectangle",
+      "kind": "speech",
+      "group": "Dialogue",
+      "family": "superellipse",
+      "shape": {
+        "base": "superellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 3.1,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "pointed",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Zachte moderne dialoog",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_rounded_box",
+      "index": 6,
+      "label": "Rounded Box",
+      "kind": "speech",
+      "group": "Dialogue",
+      "family": "superellipse",
+      "shape": {
+        "base": "superellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 4.5,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "pointed",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Strakke goed leesbare dialoog",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_flat_bottom",
+      "index": 7,
+      "label": "Flat Bottom",
+      "kind": "speech",
+      "group": "Dialogue",
+      "family": "flat",
+      "shape": {
+        "base": "flat",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.78,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "pointed",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Stabiel uitgelijnde tekst",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_bean",
+      "index": 8,
+      "label": "Bean",
+      "kind": "speech",
+      "group": "Dialogue",
+      "family": "bean",
+      "shape": {
+        "base": "bean",
+        "lobes": 8,
+        "amplitude": 0.13,
+        "phase": 0.7,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "curved",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0.22
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Organische, losse dialoog",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_organic_dialogue",
+      "index": 9,
+      "label": "Organic Dialogue",
+      "kind": "speech",
+      "group": "Dialogue",
+      "family": "blob",
+      "shape": {
+        "base": "blob",
+        "lobes": 5,
+        "amplitude": 0.11,
+        "phase": 1.2,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "pointed",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Natuurlijke asymmetrische tekst",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_classic_comic",
+      "index": 10,
+      "label": "Classic Comic",
+      "kind": "speech",
+      "group": "Dialogue",
+      "family": "ellipse",
+      "shape": {
+        "base": "ellipse",
+        "lobes": 4,
+        "amplitude": 0.035,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "pointed",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Klassieke comicballon",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "caption_box_classic",
+      "index": 11,
+      "label": "Caption Classic",
+      "kind": "caption",
+      "group": "Caption",
+      "family": "superellipse",
+      "shape": {
+        "base": "superellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 18,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "clean",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "none",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 440,
+        "h": 104,
+        "font_size": 28,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "clean",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Verteltekst in strak kader",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "caption_box_rounded",
+      "index": 12,
+      "label": "Caption Rounded",
+      "kind": "caption",
+      "group": "Caption",
+      "family": "superellipse",
+      "shape": {
+        "base": "superellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 4.8,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "clean",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "none",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 440,
+        "h": 104,
+        "font_size": 28,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "clean",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Zacht vertelkader",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "caption_box_empire",
+      "index": 13,
+      "label": "Valhalla Narrator",
+      "kind": "caption",
+      "group": "Caption",
+      "family": "superellipse",
+      "shape": {
+        "base": "superellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 9,
+        "line": "solid",
+        "decoration": "ornate",
+        "bottom": 0.85,
+        "ink_style": "clean",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "none",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 440,
+        "h": 104,
+        "font_size": 28,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "clean",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Valhalla vertelstrook",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "caption_scroll",
+      "index": 14,
+      "label": "Scroll Caption",
+      "kind": "caption",
+      "group": "Caption",
+      "family": "scroll",
+      "shape": {
+        "base": "scroll",
+        "lobes": 6,
+        "amplitude": 0.07,
+        "phase": 0,
+        "power": 6,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "clean",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "none",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 440,
+        "h": 104,
+        "font_size": 28,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "clean",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Historische of herinneringsvertelling",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "caption_note",
+      "index": 15,
+      "label": "Note Caption",
+      "kind": "caption",
+      "group": "Caption",
+      "family": "note",
+      "shape": {
+        "base": "note",
+        "lobes": 8,
+        "amplitude": 0.03,
+        "phase": 0,
+        "power": 9,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "clean",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "none",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 440,
+        "h": 104,
+        "font_size": 28,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "clean",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Korte notitie of terzijde",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_caption_hybrid",
+      "index": 16,
+      "label": "Caption Hybrid",
+      "kind": "caption",
+      "group": "Caption",
+      "family": "superellipse",
+      "shape": {
+        "base": "superellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 5,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "clean",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "short",
+        "width": 0.055,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 440,
+        "h": 104,
+        "font_size": 28,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "clean",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Caption met subtiele spraakstaart",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_rough_handdrawn",
+      "index": 17,
+      "label": "Rough Hand-drawn",
+      "kind": "speech",
+      "group": "Emotional",
+      "family": "rough",
+      "shape": {
+        "base": "rough",
+        "lobes": 13,
+        "amplitude": 0.055,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "pointed",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Emotionele of instabiele dialoog",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_nervous",
+      "index": 18,
+      "label": "Nervous",
+      "kind": "speech",
+      "group": "Emotional",
+      "family": "rough",
+      "shape": {
+        "base": "rough",
+        "lobes": 25,
+        "amplitude": 0.065,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "thin",
+        "width": 0.033,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Spanning en nervositeit",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_embarrassed",
+      "index": 19,
+      "label": "Embarrassed",
+      "kind": "speech",
+      "group": "Emotional",
+      "family": "blob",
+      "shape": {
+        "base": "blob",
+        "lobes": 7,
+        "amplitude": 0.075,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "short",
+        "width": 0.055,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Gênante, aarzelende uitspraken",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_crying",
+      "index": 20,
+      "label": "Crying",
+      "kind": "speech",
+      "group": "Emotional",
+      "family": "droop",
+      "shape": {
+        "base": "droop",
+        "lobes": 8,
+        "amplitude": 0.095,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "curved",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0.22
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Snikken en emotionele spraak",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_anger_compressed",
+      "index": 21,
+      "label": "Anger Compressed",
+      "kind": "speech",
+      "group": "Emotional",
+      "family": "angular",
+      "shape": {
+        "base": "angular",
+        "lobes": 13,
+        "amplitude": 0.075,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "short",
+        "width": 0.055,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Ingehouden boosheid",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_panic_wobble",
+      "index": 22,
+      "label": "Panic Wobble",
+      "kind": "speech",
+      "group": "Emotional",
+      "family": "rough",
+      "shape": {
+        "base": "rough",
+        "lobes": 17,
+        "amplitude": 0.11,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "zigzag",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Paniek, haast en onrust",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_romantic_soft",
+      "index": 23,
+      "label": "Romantic Soft",
+      "kind": "speech",
+      "group": "Emotional",
+      "family": "petal",
+      "shape": {
+        "base": "petal",
+        "lobes": 6,
+        "amplitude": 0.075,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "curved",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0.22
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#faeee7",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Tedere, zachte dialogen",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_seductive_curve",
+      "index": 24,
+      "label": "Seductive Curve",
+      "kind": "speech",
+      "group": "Emotional",
+      "family": "bean",
+      "shape": {
+        "base": "bean",
+        "lobes": 3,
+        "amplitude": 0.09,
+        "phase": 1.9,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "curved",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0.22
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#faeee7",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Intieme, elegante dialoog",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_whisper_dashed",
+      "index": 25,
+      "label": "Whisper Dashed",
+      "kind": "speech",
+      "group": "Whisper",
+      "family": "ellipse",
+      "shape": {
+        "base": "ellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 2,
+        "line": "dashed",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "fine",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "thin",
+        "width": 0.033,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#806f62",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.1,
+        "fill_opacity": 1.0,
+        "ink_style": "fine",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Zacht fluisteren",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_whisper_fade",
+      "index": 26,
+      "label": "Whisper Fade",
+      "kind": "speech",
+      "group": "Whisper",
+      "family": "ellipse",
+      "shape": {
+        "base": "ellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 2,
+        "line": "faint",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "fine",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "thin",
+        "width": 0.033,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#806f62",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.1,
+        "fill_opacity": 1.0,
+        "ink_style": "fine",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Heel zacht spreken",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_whisper_cloud",
+      "index": 27,
+      "label": "Whisper Cloud",
+      "kind": "speech",
+      "group": "Whisper",
+      "family": "cloud",
+      "shape": {
+        "base": "cloud",
+        "lobes": 9,
+        "amplitude": 0.065,
+        "phase": 0,
+        "power": 2,
+        "line": "dashed",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "fine",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "short",
+        "width": 0.055,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#806f62",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.1,
+        "fill_opacity": 1.0,
+        "ink_style": "fine",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Zachte, bijna gedachte-achtige spraak",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_secretive",
+      "index": 28,
+      "label": "Secretive",
+      "kind": "speech",
+      "group": "Whisper",
+      "family": "superellipse",
+      "shape": {
+        "base": "superellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 3,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "short",
+        "width": 0.055,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Geheimzinnig spreken",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_breath",
+      "index": 29,
+      "label": "Breath",
+      "kind": "speech",
+      "group": "Whisper",
+      "family": "wave",
+      "shape": {
+        "base": "wave",
+        "lobes": 7,
+        "amplitude": 0.025,
+        "phase": 0,
+        "power": 2,
+        "line": "faint",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "curved",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0.22
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Zachte ademspraak",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_fragile",
+      "index": 30,
+      "label": "Fragile",
+      "kind": "speech",
+      "group": "Whisper",
+      "family": "rough",
+      "shape": {
+        "base": "rough",
+        "lobes": 19,
+        "amplitude": 0.025,
+        "phase": 0,
+        "power": 2,
+        "line": "thin",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "thin",
+        "width": 0.033,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Kwetsbare stem",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_shout_spike",
+      "index": 31,
+      "label": "Shout Spike",
+      "kind": "speech",
+      "group": "Shout",
+      "family": "burst",
+      "shape": {
+        "base": "burst",
+        "lobes": 13,
+        "amplitude": 0.24,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "brush",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "pointed",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#3b241e",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 3.5,
+        "fill_opacity": 1.0,
+        "ink_style": "brush",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Schreeuw of luide uitroep",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_burst_heavy",
+      "index": 32,
+      "label": "Heavy Burst",
+      "kind": "speech",
+      "group": "Shout",
+      "family": "burst",
+      "shape": {
+        "base": "burst",
+        "lobes": 19,
+        "amplitude": 0.31,
+        "phase": 0,
+        "power": 2,
+        "line": "heavy",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "brush",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "short",
+        "width": 0.055,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#3b241e",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 3.5,
+        "fill_opacity": 1.0,
+        "ink_style": "brush",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Explosieve uitroep",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_alarm",
+      "index": 33,
+      "label": "Alarm",
+      "kind": "speech",
+      "group": "Shout",
+      "family": "burst",
+      "shape": {
+        "base": "burst",
+        "lobes": 10,
+        "amplitude": 0.19,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "brush",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "pointed",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#3b241e",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 3.5,
+        "fill_opacity": 1.0,
+        "ink_style": "brush",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Waarschuwing of alarm",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_shock_jagged",
+      "index": 34,
+      "label": "Shock Jagged",
+      "kind": "speech",
+      "group": "Shout",
+      "family": "jagged",
+      "shape": {
+        "base": "jagged",
+        "lobes": 17,
+        "amplitude": 0.18,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "zigzag",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#3b241e",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 3.5,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Plotselinge shock",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_command",
+      "index": 35,
+      "label": "Command",
+      "kind": "speech",
+      "group": "Shout",
+      "family": "angular",
+      "shape": {
+        "base": "angular",
+        "lobes": 9,
+        "amplitude": 0.15,
+        "phase": 0,
+        "power": 2,
+        "line": "heavy",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "short",
+        "width": 0.055,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#3b241e",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 3.5,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Autoritair bevel",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_electric",
+      "index": 36,
+      "label": "Electric",
+      "kind": "speech",
+      "group": "Shout",
+      "family": "jagged",
+      "shape": {
+        "base": "jagged",
+        "lobes": 25,
+        "amplitude": 0.12,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "zigzag",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#3b241e",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 3.5,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Elektrische, gejaagde uitroep",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_offscreen",
+      "index": 37,
+      "label": "Off-screen",
+      "kind": "speech",
+      "group": "Special",
+      "family": "ellipse",
+      "shape": {
+        "base": "ellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "offscreen",
+        "width": 0.085,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Spreker buiten het panel",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_dual_tail",
+      "index": 38,
+      "label": "Dual Tail",
+      "kind": "speech",
+      "group": "Special",
+      "family": "ellipse",
+      "shape": {
+        "base": "ellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "dual",
+        "width": 0.085,
+        "count": 2,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Twee sprekers tegelijk",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_group_dialogue",
+      "index": 39,
+      "label": "Group Dialogue",
+      "kind": "speech",
+      "group": "Special",
+      "family": "superellipse",
+      "shape": {
+        "base": "superellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 3,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "triple",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 485,
+        "h": 142,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Gezamenlijke uitspraak van een groep",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_broken_dialogue",
+      "index": 40,
+      "label": "Broken Dialogue",
+      "kind": "speech",
+      "group": "Special",
+      "family": "rough",
+      "shape": {
+        "base": "rough",
+        "lobes": 11,
+        "amplitude": 0.032,
+        "phase": 0,
+        "power": 2,
+        "line": "broken",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "thin",
+        "width": 0.033,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Afgebroken of verzwakte woorden",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_classic_cloud",
+      "index": 41,
+      "label": "Classic Cloud",
+      "kind": "thought",
+      "group": "Thought / Basic",
+      "family": "cloud",
+      "shape": {
+        "base": "cloud",
+        "lobes": 10,
+        "amplitude": 0.12,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Neutrale gedachten",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_soft_cloud",
+      "index": 42,
+      "label": "Soft Cloud",
+      "kind": "thought",
+      "group": "Thought / Basic",
+      "family": "cloud",
+      "shape": {
+        "base": "cloud",
+        "lobes": 7,
+        "amplitude": 0.09,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Zachte ontspannen gedachten",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_dense_cloud",
+      "index": 43,
+      "label": "Dense Cloud",
+      "kind": "thought",
+      "group": "Thought / Basic",
+      "family": "cloud",
+      "shape": {
+        "base": "cloud",
+        "lobes": 17,
+        "amplitude": 0.11,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Drukke gedachten",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_whisper_thought",
+      "index": 44,
+      "label": "Whisper Thought",
+      "kind": "thought",
+      "group": "Thought / Basic",
+      "family": "cloud",
+      "shape": {
+        "base": "cloud",
+        "lobes": 8,
+        "amplitude": 0.07,
+        "phase": 0,
+        "power": 2,
+        "line": "thin",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "fine",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#806f62",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.1,
+        "fill_opacity": 1.0,
+        "ink_style": "fine",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Onzekere innerlijke stem",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_dream_cloud",
+      "index": 45,
+      "label": "Dream Cloud",
+      "kind": "thought",
+      "group": "Thought / Narrative",
+      "family": "cloud",
+      "shape": {
+        "base": "cloud",
+        "lobes": 8,
+        "amplitude": 0.13,
+        "phase": 0,
+        "power": 2,
+        "line": "faint",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "fine",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 4,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "fine",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Droom en fantasie",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_memory_bubble",
+      "index": 46,
+      "label": "Memory Bubble",
+      "kind": "thought",
+      "group": "Thought / Narrative",
+      "family": "cloud",
+      "shape": {
+        "base": "cloud",
+        "lobes": 11,
+        "amplitude": 0.08,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "memory",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#e8dcc4",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Herinnering of flashback",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_romantic_thought",
+      "index": 47,
+      "label": "Romantic Thought",
+      "kind": "thought",
+      "group": "Thought / Emotional",
+      "family": "petal",
+      "shape": {
+        "base": "petal",
+        "lobes": 7,
+        "amplitude": 0.1,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#faeee7",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Verliefdheid en verlangen",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_anxious_thought",
+      "index": 48,
+      "label": "Anxious Thought",
+      "kind": "thought",
+      "group": "Thought / Emotional",
+      "family": "rough",
+      "shape": {
+        "base": "rough",
+        "lobes": 17,
+        "amplitude": 0.075,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Onrust en onzekerheid",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_panic_thought",
+      "index": 49,
+      "label": "Panic Thought",
+      "kind": "thought",
+      "group": "Thought / Emotional",
+      "family": "jagged",
+      "shape": {
+        "base": "jagged",
+        "lobes": 14,
+        "amplitude": 0.13,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Schrik of paniek in gedachten",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_confusion_spiral",
+      "index": 50,
+      "label": "Confusion Spiral",
+      "kind": "thought",
+      "group": "Thought / Special",
+      "family": "spiral",
+      "shape": {
+        "base": "spiral",
+        "lobes": 6,
+        "amplitude": 0.11,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Verwarring en desoriëntatie",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_gloom_bubble",
+      "index": 51,
+      "label": "Gloom",
+      "kind": "thought",
+      "group": "Thought / Emotional",
+      "family": "droop",
+      "shape": {
+        "base": "droop",
+        "lobes": 7,
+        "amplitude": 0.085,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Verdriet en teleurstelling",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_angry_thought",
+      "index": 52,
+      "label": "Angry Thought",
+      "kind": "thought",
+      "group": "Thought / Emotional",
+      "family": "angular",
+      "shape": {
+        "base": "angular",
+        "lobes": 11,
+        "amplitude": 0.1,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Ingehouden innerlijke woede",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_heat_thought",
+      "index": 53,
+      "label": "Heat Thought",
+      "kind": "thought",
+      "group": "Thought / Emotional",
+      "family": "wave",
+      "shape": {
+        "base": "wave",
+        "lobes": 5,
+        "amplitude": 0.09,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f5e4d7",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Warmte, spanning en opwinding",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_embarrassed_thought",
+      "index": 54,
+      "label": "Embarrassed Thought",
+      "kind": "thought",
+      "group": "Thought / Emotional",
+      "family": "cloud",
+      "shape": {
+        "base": "cloud",
+        "lobes": 6,
+        "amplitude": 0.08,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 220,
+        "h": 153,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Schaamte of ongemak",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_caption_hybrid",
+      "index": 55,
+      "label": "Thought Caption Hybrid",
+      "kind": "thought",
+      "group": "Thought / Narrative",
+      "family": "superellipse",
+      "shape": {
+        "base": "superellipse",
+        "lobes": 8,
+        "amplitude": 0,
+        "phase": 0,
+        "power": 5,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Literaire innerlijke monoloog",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_empire_ornate",
+      "index": 56,
+      "label": "Ornate Valhalla Thought",
+      "kind": "thought",
+      "group": "Thought / Narrative",
+      "family": "cloud",
+      "shape": {
+        "base": "cloud",
+        "lobes": 8,
+        "amplitude": 0.085,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "ornate",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Verfijnde klassieke gedachte",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_torn_paper",
+      "index": 57,
+      "label": "Torn Paper Thought",
+      "kind": "thought",
+      "group": "Thought / Narrative",
+      "family": "torn",
+      "shape": {
+        "base": "torn",
+        "lobes": 21,
+        "amplitude": 0.06,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Beschadigde herinnering",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_faded_ghost",
+      "index": 58,
+      "label": "Faded Ghost Thought",
+      "kind": "thought",
+      "group": "Thought / Narrative",
+      "family": "cloud",
+      "shape": {
+        "base": "cloud",
+        "lobes": 9,
+        "amplitude": 0.065,
+        "phase": 0,
+        "power": 2,
+        "line": "faint",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "fine",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f9f5ec",
+        "stroke": "#8d8177",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 0.62,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "fine",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Vage of vervagende gedachte",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_multi_chain",
+      "index": 59,
+      "label": "Multi-Thought Chain",
+      "kind": "thought",
+      "group": "Thought / Special",
+      "family": "stack",
+      "shape": {
+        "base": "stack",
+        "lobes": 9,
+        "amplitude": 0.12,
+        "phase": 0,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "quill",
+        "ink_roughness": 0.08
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 4,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Gedachten die elkaar opvolgen",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "thought_broken_thought",
+      "index": 60,
+      "label": "Broken Thought",
+      "kind": "thought",
+      "group": "Thought / Narrative",
+      "family": "rough",
+      "shape": {
+        "base": "rough",
+        "lobes": 13,
+        "amplitude": 0.065,
+        "phase": 0,
+        "power": 2,
+        "line": "broken",
+        "decoration": "none",
+        "bottom": 0.85,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.085,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 154,
+        "font_size": 29,
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#32251f",
+        "font": "serif",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.19,
+        "tail_curve": 0.4
+      },
+      "recommended_usage": "Afgebroken gedachten",
+      "editable": true,
+      "source": "original_vector"
+    },
+    {
+      "id": "speech_ink_brush_oval",
+      "index": 61,
+      "label": "Hand-Inked Oval",
+      "kind": "speech",
+      "group": "Ink Atelier",
+      "family": "custom_ink",
+      "shape": {
+        "base": "brush_oval",
+        "lobes": 7,
+        "amplitude": 0.12,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.32,
+        "anchors": [
+          [
+            0.03,
+            0.48
+          ],
+          [
+            0.07,
+            0.25
+          ],
+          [
+            0.21,
+            0.08
+          ],
+          [
+            0.44,
+            0.04
+          ],
+          [
+            0.67,
+            0.05
+          ],
+          [
+            0.84,
+            0.15
+          ],
+          [
+            0.94,
+            0.33
+          ],
+          [
+            0.97,
+            0.49
+          ],
+          [
+            0.92,
+            0.68
+          ],
+          [
+            0.76,
+            0.84
+          ],
+          [
+            0.56,
+            0.91
+          ],
+          [
+            0.32,
+            0.89
+          ],
+          [
+            0.14,
+            0.8
+          ],
+          [
+            0.05,
+            0.63
+          ]
+        ]
+      },
+      "tail": {
+        "type": "curved",
+        "width": 0.078,
+        "count": 0,
+        "curve": 0.65
+      },
+      "defaults": {
+        "w": 350,
+        "h": 178,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 1.0,
+        "stroke_width": 6.3,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.32,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Expressieve dialoog met onregelmatige penseelrand",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "speech_ink_long_stem",
+      "index": 62,
+      "label": "Long Ink Stem",
+      "kind": "speech",
+      "group": "Ink Atelier",
+      "family": "custom_ink",
+      "shape": {
+        "base": "loose_oval",
+        "lobes": 7,
+        "amplitude": 0.12,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.32,
+        "anchors": [
+          [
+            0.07,
+            0.45
+          ],
+          [
+            0.08,
+            0.25
+          ],
+          [
+            0.24,
+            0.11
+          ],
+          [
+            0.43,
+            0.06
+          ],
+          [
+            0.62,
+            0.08
+          ],
+          [
+            0.82,
+            0.15
+          ],
+          [
+            0.95,
+            0.36
+          ],
+          [
+            0.93,
+            0.57
+          ],
+          [
+            0.83,
+            0.75
+          ],
+          [
+            0.65,
+            0.85
+          ],
+          [
+            0.39,
+            0.91
+          ],
+          [
+            0.18,
+            0.83
+          ],
+          [
+            0.07,
+            0.67
+          ]
+        ]
+      },
+      "tail": {
+        "type": "stem",
+        "width": 0.014,
+        "count": 0,
+        "curve": 0.65
+      },
+      "defaults": {
+        "w": 315,
+        "h": 180,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 1.0,
+        "stroke_width": 6.3,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.32,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Lange fijne, organisch doorlopende spreekstaart",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "speech_ink_reed",
+      "index": 63,
+      "label": "Reed Pen Oval",
+      "kind": "speech",
+      "group": "Ink Atelier",
+      "family": "custom_ink",
+      "shape": {
+        "base": "brush_oval",
+        "lobes": 7,
+        "amplitude": 0.12,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "quill",
+        "ink_roughness": 0.16,
+        "anchors": [
+          [
+            0.05,
+            0.51
+          ],
+          [
+            0.06,
+            0.31
+          ],
+          [
+            0.19,
+            0.13
+          ],
+          [
+            0.36,
+            0.07
+          ],
+          [
+            0.6,
+            0.09
+          ],
+          [
+            0.84,
+            0.2
+          ],
+          [
+            0.94,
+            0.38
+          ],
+          [
+            0.93,
+            0.58
+          ],
+          [
+            0.8,
+            0.79
+          ],
+          [
+            0.58,
+            0.87
+          ],
+          [
+            0.37,
+            0.89
+          ],
+          [
+            0.16,
+            0.78
+          ]
+        ]
+      },
+      "tail": {
+        "type": "curved",
+        "width": 0.078,
+        "count": 0,
+        "curve": 0.65
+      },
+      "defaults": {
+        "w": 305,
+        "h": 186,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 0.94,
+        "stroke_width": 6.3,
+        "ink_style": "quill",
+        "ink_roughness": 0.16,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Natuurlijk gekrabbelde dialoog en zachte stem",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "speech_ink_swoop",
+      "index": 64,
+      "label": "Swooping Tail",
+      "kind": "speech",
+      "group": "Ink Atelier",
+      "family": "custom_ink",
+      "shape": {
+        "base": "sweeping",
+        "lobes": 7,
+        "amplitude": 0.12,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.32,
+        "anchors": [
+          [
+            0.06,
+            0.51
+          ],
+          [
+            0.08,
+            0.3
+          ],
+          [
+            0.25,
+            0.12
+          ],
+          [
+            0.46,
+            0.05
+          ],
+          [
+            0.68,
+            0.09
+          ],
+          [
+            0.87,
+            0.23
+          ],
+          [
+            0.95,
+            0.4
+          ],
+          [
+            0.93,
+            0.61
+          ],
+          [
+            0.77,
+            0.81
+          ],
+          [
+            0.55,
+            0.9
+          ],
+          [
+            0.31,
+            0.83
+          ],
+          [
+            0.12,
+            0.71
+          ]
+        ]
+      },
+      "tail": {
+        "type": "swoop",
+        "width": 0.035,
+        "count": 0,
+        "curve": 0.65
+      },
+      "defaults": {
+        "w": 345,
+        "h": 172,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 1.0,
+        "stroke_width": 6.3,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.32,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Vloeiende, sierlijke gebogen staart",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "speech_ink_nervous",
+      "index": 65,
+      "label": "Trembling Ink",
+      "kind": "speech",
+      "group": "Ink Atelier",
+      "family": "custom_ink",
+      "shape": {
+        "base": "ragged",
+        "lobes": 7,
+        "amplitude": 0.12,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "scratch",
+        "ink_roughness": 0.32
+      },
+      "tail": {
+        "type": "pointed",
+        "width": 0.078,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 320,
+        "h": 185,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 0.86,
+        "stroke_width": 3.2,
+        "ink_style": "scratch",
+        "ink_roughness": 0.32,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Bevende stem, spanning en aarzeling",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "speech_ink_fragile",
+      "index": 66,
+      "label": "Fragile Open Contour",
+      "kind": "speech",
+      "group": "Ink Atelier",
+      "family": "custom_ink",
+      "shape": {
+        "base": "sigh",
+        "lobes": 7,
+        "amplitude": 0.08,
+        "phase": 0.5,
+        "power": 2,
+        "line": "broken",
+        "decoration": "none",
+        "ink_style": "broken",
+        "ink_roughness": 0.16,
+        "anchors": [
+          [
+            0.03,
+            0.45
+          ],
+          [
+            0.09,
+            0.22
+          ],
+          [
+            0.24,
+            0.09
+          ],
+          [
+            0.5,
+            0.04
+          ],
+          [
+            0.74,
+            0.13
+          ],
+          [
+            0.91,
+            0.25
+          ],
+          [
+            0.97,
+            0.47
+          ],
+          [
+            0.85,
+            0.72
+          ],
+          [
+            0.66,
+            0.88
+          ],
+          [
+            0.4,
+            0.91
+          ],
+          [
+            0.2,
+            0.82
+          ],
+          [
+            0.05,
+            0.61
+          ]
+        ]
+      },
+      "tail": {
+        "type": "stem",
+        "width": 0.014,
+        "count": 0,
+        "curve": 0.65
+      },
+      "defaults": {
+        "w": 345,
+        "h": 185,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 0.28,
+        "stroke_width": 2.5,
+        "ink_style": "broken",
+        "ink_roughness": 0.16,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Halfover transparante ballon met onderbroken rand",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "speech_ink_fading",
+      "index": 67,
+      "label": "Fading Whisper",
+      "kind": "speech",
+      "group": "Ink Atelier",
+      "family": "custom_ink",
+      "shape": {
+        "base": "smoke",
+        "lobes": 7,
+        "amplitude": 0.08,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "fine",
+        "ink_roughness": 0.16,
+        "anchors": [
+          [
+            0.06,
+            0.5
+          ],
+          [
+            0.09,
+            0.27
+          ],
+          [
+            0.28,
+            0.1
+          ],
+          [
+            0.55,
+            0.07
+          ],
+          [
+            0.77,
+            0.19
+          ],
+          [
+            0.94,
+            0.39
+          ],
+          [
+            0.94,
+            0.58
+          ],
+          [
+            0.77,
+            0.78
+          ],
+          [
+            0.53,
+            0.87
+          ],
+          [
+            0.31,
+            0.87
+          ],
+          [
+            0.11,
+            0.71
+          ]
+        ]
+      },
+      "tail": {
+        "type": "swoop",
+        "width": 0.035,
+        "count": 0,
+        "curve": 0.65
+      },
+      "defaults": {
+        "w": 345,
+        "h": 184,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 0.18,
+        "stroke_width": 2.0,
+        "ink_style": "fine",
+        "ink_roughness": 0.16,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Zachte, bijna doorschijnende fluistervorm",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "speech_ink_cry",
+      "index": 68,
+      "label": "Crying Drift",
+      "kind": "speech",
+      "group": "Ink Atelier",
+      "family": "custom_ink",
+      "shape": {
+        "base": "falling",
+        "lobes": 7,
+        "amplitude": 0.12,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.32,
+        "anchors": [
+          [
+            0.08,
+            0.47
+          ],
+          [
+            0.1,
+            0.19
+          ],
+          [
+            0.32,
+            0.09
+          ],
+          [
+            0.57,
+            0.14
+          ],
+          [
+            0.81,
+            0.11
+          ],
+          [
+            0.96,
+            0.32
+          ],
+          [
+            0.93,
+            0.52
+          ],
+          [
+            0.81,
+            0.82
+          ],
+          [
+            0.58,
+            0.91
+          ],
+          [
+            0.34,
+            0.96
+          ],
+          [
+            0.18,
+            0.81
+          ],
+          [
+            0.05,
+            0.67
+          ]
+        ]
+      },
+      "tail": {
+        "type": "stem",
+        "width": 0.014,
+        "count": 0,
+        "curve": 0.65
+      },
+      "defaults": {
+        "w": 320,
+        "h": 195,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 0.65,
+        "stroke_width": 3.3,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.32,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Zwakke uitgesproken woorden met scheve, hangende rand",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "speech_ink_shard",
+      "index": 69,
+      "label": "Ink Shard Shout",
+      "kind": "speech",
+      "group": "Impact & Cry",
+      "family": "custom_ink",
+      "shape": {
+        "base": "shout_right",
+        "lobes": 9,
+        "amplitude": 0.23,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "brush",
+        "ink_roughness": 0.32
+      },
+      "tail": {
+        "type": "zigzag",
+        "width": 0.078,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 355,
+        "h": 204,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 1,
+        "stroke_width": 4.8,
+        "ink_style": "brush",
+        "ink_roughness": 0.32,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Kreet met aan de rechterzijde uitschietende contour",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "speech_ink_splinter",
+      "index": 70,
+      "label": "Splinter Burst",
+      "kind": "speech",
+      "group": "Impact & Cry",
+      "family": "custom_ink",
+      "shape": {
+        "base": "scream",
+        "lobes": 12,
+        "amplitude": 0.25,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "brush",
+        "ink_roughness": 0.32
+      },
+      "tail": {
+        "type": "zigzag",
+        "width": 0.078,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 360,
+        "h": 210,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 0.92,
+        "stroke_width": 4.7,
+        "ink_style": "brush",
+        "ink_roughness": 0.32,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Stervormige geschreeuwde tekst met scherpe splinters",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "speech_ink_breakout",
+      "index": 71,
+      "label": "Breakout Emphasis",
+      "kind": "speech",
+      "group": "Impact & Cry",
+      "family": "custom_ink",
+      "shape": {
+        "base": "breakout",
+        "lobes": 7,
+        "amplitude": 0.3,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.32
+      },
+      "tail": {
+        "type": "swoop",
+        "width": 0.035,
+        "count": 0,
+        "curve": 0.65
+      },
+      "defaults": {
+        "w": 370,
+        "h": 195,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 0.98,
+        "stroke_width": 4.3,
+        "ink_style": "hand_ink",
+        "ink_roughness": 0.32,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Zachte aanloop die uitbarst in hoekige nadruk",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "speech_ink_rough_page",
+      "index": 72,
+      "label": "Torn-Edge Statement",
+      "kind": "speech",
+      "group": "Impact & Cry",
+      "family": "custom_ink",
+      "shape": {
+        "base": "peel",
+        "lobes": 7,
+        "amplitude": 0.12,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "scratch",
+        "ink_roughness": 0.32
+      },
+      "tail": {
+        "type": "curved",
+        "width": 0.078,
+        "count": 0,
+        "curve": 0.65
+      },
+      "defaults": {
+        "w": 345,
+        "h": 188,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 0.55,
+        "stroke_width": 3.5,
+        "ink_style": "scratch",
+        "ink_roughness": 0.32,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Ruwe papierachtige speech met beschadigde rand",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "speech_ink_dialogue_ribbon",
+      "index": 73,
+      "label": "Ink Ribbon",
+      "kind": "speech",
+      "group": "Ink Atelier",
+      "family": "custom_ink",
+      "shape": {
+        "base": "ribbon",
+        "lobes": 7,
+        "amplitude": 0.12,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "quill",
+        "ink_roughness": 0.16,
+        "anchors": [
+          [
+            0.06,
+            0.31
+          ],
+          [
+            0.17,
+            0.1
+          ],
+          [
+            0.4,
+            0.08
+          ],
+          [
+            0.67,
+            0.09
+          ],
+          [
+            0.88,
+            0.15
+          ],
+          [
+            0.96,
+            0.36
+          ],
+          [
+            0.95,
+            0.6
+          ],
+          [
+            0.82,
+            0.8
+          ],
+          [
+            0.58,
+            0.91
+          ],
+          [
+            0.35,
+            0.84
+          ],
+          [
+            0.11,
+            0.8
+          ],
+          [
+            0.04,
+            0.59
+          ]
+        ]
+      },
+      "tail": {
+        "type": "swoop",
+        "width": 0.035,
+        "count": 0,
+        "curve": 0.65
+      },
+      "defaults": {
+        "w": 370,
+        "h": 155,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 0.72,
+        "stroke_width": 6.3,
+        "ink_style": "quill",
+        "ink_roughness": 0.16,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Horizontale lange handgetekende dialogen",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "speech_ink_jagged_stem",
+      "index": 74,
+      "label": "Jagged Long Cry",
+      "kind": "speech",
+      "group": "Impact & Cry",
+      "family": "custom_ink",
+      "shape": {
+        "base": "gash",
+        "lobes": 7,
+        "amplitude": 0.12,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "brush",
+        "ink_roughness": 0.32
+      },
+      "tail": {
+        "type": "stem",
+        "width": 0.014,
+        "count": 0,
+        "curve": 0.65
+      },
+      "defaults": {
+        "w": 310,
+        "h": 210,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 0.85,
+        "stroke_width": 4.3,
+        "ink_style": "brush",
+        "ink_roughness": 0.32,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Nerveuze uitroep met langgerekte staart",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "thought_ink_whisper",
+      "index": 75,
+      "label": "Ink Whisper Thought",
+      "kind": "thought",
+      "group": "Ink Thought",
+      "family": "custom_ink",
+      "shape": {
+        "base": "brush_oval",
+        "lobes": 7,
+        "amplitude": 0.12,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "fine",
+        "ink_roughness": 0.16,
+        "anchors": [
+          [
+            0.06,
+            0.45
+          ],
+          [
+            0.13,
+            0.24
+          ],
+          [
+            0.32,
+            0.11
+          ],
+          [
+            0.53,
+            0.09
+          ],
+          [
+            0.78,
+            0.15
+          ],
+          [
+            0.94,
+            0.35
+          ],
+          [
+            0.94,
+            0.61
+          ],
+          [
+            0.74,
+            0.83
+          ],
+          [
+            0.49,
+            0.88
+          ],
+          [
+            0.23,
+            0.83
+          ],
+          [
+            0.08,
+            0.65
+          ]
+        ]
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.078,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 335,
+        "h": 192,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 0.32,
+        "stroke_width": 2.4,
+        "ink_style": "fine",
+        "ink_roughness": 0.16,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Lichte handgetekende gedachten met zachte vulling",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "thought_ink_fragile",
+      "index": 76,
+      "label": "Broken Memory Thought",
+      "kind": "thought",
+      "group": "Ink Thought",
+      "family": "custom_ink",
+      "shape": {
+        "base": "peel",
+        "lobes": 7,
+        "amplitude": 0.12,
+        "phase": 0.5,
+        "power": 2,
+        "line": "broken",
+        "decoration": "none",
+        "ink_style": "broken",
+        "ink_roughness": 0.16
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.078,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 330,
+        "h": 186,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 0.2,
+        "stroke_width": 2.6,
+        "ink_style": "broken",
+        "ink_roughness": 0.16,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Onvaste of fragmentarische herinnering",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "thought_ink_dark",
+      "index": 77,
+      "label": "Heavy Ink Thought",
+      "kind": "thought",
+      "group": "Ink Thought",
+      "family": "custom_ink",
+      "shape": {
+        "base": "ragged",
+        "lobes": 7,
+        "amplitude": 0.12,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "brush",
+        "ink_roughness": 0.32
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.078,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 326,
+        "h": 190,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 0.82,
+        "stroke_width": 4.6,
+        "ink_style": "brush",
+        "ink_roughness": 0.32,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Zware, turbulente interne monoloog",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "thought_ink_floating",
+      "index": 78,
+      "label": "Floating Reverie",
+      "kind": "thought",
+      "group": "Ink Thought",
+      "family": "custom_ink",
+      "shape": {
+        "base": "smoke",
+        "lobes": 7,
+        "amplitude": 0.08,
+        "phase": 0.5,
+        "power": 2,
+        "line": "solid",
+        "decoration": "none",
+        "ink_style": "quill",
+        "ink_roughness": 0.16,
+        "anchors": [
+          [
+            0.05,
+            0.4
+          ],
+          [
+            0.16,
+            0.18
+          ],
+          [
+            0.38,
+            0.1
+          ],
+          [
+            0.62,
+            0.08
+          ],
+          [
+            0.87,
+            0.21
+          ],
+          [
+            0.98,
+            0.47
+          ],
+          [
+            0.89,
+            0.7
+          ],
+          [
+            0.69,
+            0.87
+          ],
+          [
+            0.45,
+            0.89
+          ],
+          [
+            0.19,
+            0.77
+          ],
+          [
+            0.04,
+            0.58
+          ]
+        ]
+      },
+      "tail": {
+        "type": "chain",
+        "width": 0.078,
+        "count": 3,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 355,
+        "h": 190,
+        "font_size": 32,
+        "fill": "#f6eedc",
+        "stroke": "#30221e",
+        "color": "#261c1a",
+        "font": "hand",
+        "opacity": 1.0,
+        "fill_opacity": 0.18,
+        "stroke_width": 3.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.16,
+        "tail_curve": 0.65
+      },
+      "recommended_usage": "Halftransparante dagdroom",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "sfx_brush_ink",
+      "index": 79,
+      "label": "Brush Scream",
+      "kind": "sfx",
+      "group": "Hand-lettered SFX",
+      "family": "text_ink",
+      "shape": {
+        "base": "none",
+        "line": "solid",
+        "ink_style": "brush"
+      },
+      "tail": {
+        "type": "none",
+        "width": 0,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 260,
+        "h": 110,
+        "font_size": 72,
+        "fill": "#ffffff",
+        "stroke": "#f8efe2",
+        "color": "#2a211e",
+        "font": "bold",
+        "opacity": 1,
+        "fill_opacity": 0,
+        "stroke_width": 2.5,
+        "sfx_style": "brush",
+        "rotation": -13
+      },
+      "recommended_usage": "Groot schuin penseelwoord",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "sfx_tall_shout",
+      "index": 80,
+      "label": "Tall Shout",
+      "kind": "sfx",
+      "group": "Hand-lettered SFX",
+      "family": "text_ink",
+      "shape": {
+        "base": "none",
+        "line": "solid",
+        "ink_style": "brush"
+      },
+      "tail": {
+        "type": "none",
+        "width": 0,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 260,
+        "h": 110,
+        "font_size": 75,
+        "fill": "#ffffff",
+        "stroke": "#e9d6c2",
+        "color": "#201d1c",
+        "font": "bold",
+        "opacity": 1,
+        "fill_opacity": 0,
+        "stroke_width": 2.5,
+        "sfx_style": "tall",
+        "rotation": -5
+      },
+      "recommended_usage": "Smalle hoge geschreeuwde letters",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "sfx_outline_cry",
+      "index": 81,
+      "label": "Outline Cry",
+      "kind": "sfx",
+      "group": "Hand-lettered SFX",
+      "family": "text_ink",
+      "shape": {
+        "base": "none",
+        "line": "solid",
+        "ink_style": "brush"
+      },
+      "tail": {
+        "type": "none",
+        "width": 0,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 260,
+        "h": 110,
+        "font_size": 71,
+        "fill": "#ffffff",
+        "stroke": "#251917",
+        "color": "#25211e",
+        "font": "bold",
+        "opacity": 1,
+        "fill_opacity": 0,
+        "stroke_width": 2.5,
+        "sfx_style": "outline",
+        "rotation": -11
+      },
+      "recommended_usage": "Hol getekende letters met zwarte omtrek",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "sfx_rough_shout",
+      "index": 82,
+      "label": "Scratchy Yell",
+      "kind": "sfx",
+      "group": "Hand-lettered SFX",
+      "family": "text_ink",
+      "shape": {
+        "base": "none",
+        "line": "solid",
+        "ink_style": "brush"
+      },
+      "tail": {
+        "type": "none",
+        "width": 0,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 260,
+        "h": 110,
+        "font_size": 69,
+        "fill": "#ffffff",
+        "stroke": "#f7e9d5",
+        "color": "#452e29",
+        "font": "bold",
+        "opacity": 1,
+        "fill_opacity": 0,
+        "stroke_width": 2.5,
+        "sfx_style": "scratch",
+        "rotation": -15
+      },
+      "recommended_usage": "Ruige nerveuze letterrand",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "sfx_rose_whisper",
+      "index": 83,
+      "label": "Rose Whisper",
+      "kind": "sfx",
+      "group": "Hand-lettered SFX",
+      "family": "text_ink",
+      "shape": {
+        "base": "none",
+        "line": "solid",
+        "ink_style": "brush"
+      },
+      "tail": {
+        "type": "none",
+        "width": 0,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 260,
+        "h": 110,
+        "font_size": 60,
+        "fill": "#ffffff",
+        "stroke": "#50352a",
+        "color": "#a43e59",
+        "font": "bold",
+        "opacity": 0.8,
+        "fill_opacity": 0,
+        "stroke_width": 2.5,
+        "sfx_style": "whisper",
+        "rotation": 5
+      },
+      "recommended_usage": "Gedempte donkerroze zachte letters",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "sfx_heavy_impact",
+      "index": 84,
+      "label": "Heavy Impact",
+      "kind": "sfx",
+      "group": "Hand-lettered SFX",
+      "family": "text_ink",
+      "shape": {
+        "base": "none",
+        "line": "solid",
+        "ink_style": "brush"
+      },
+      "tail": {
+        "type": "none",
+        "width": 0,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "w": 260,
+        "h": 110,
+        "font_size": 78,
+        "fill": "#ffffff",
+        "stroke": "#f7f3eb",
+        "color": "#231b19",
+        "font": "bold",
+        "opacity": 1,
+        "fill_opacity": 0,
+        "stroke_width": 2.5,
+        "sfx_style": "heavy",
+        "rotation": -8
+      },
+      "recommended_usage": "Zware hoofdletters met krachtige outline",
+      "editable": true,
+      "source": "original_procedural_ink_v2_1"
+    },
+    {
+      "id": "sfx_alarm_jolt",
+      "index": 85,
+      "label": "Alarm Jolt",
+      "kind": "sfx",
+      "group": "Dynamic SFX",
+      "family": "lettering",
+      "shape": {
+        "base": "text",
+        "line": "solid"
+      },
+      "tail": {
+        "type": "none",
+        "width": 0,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "fill": "#f6eedc",
+        "stroke": "#35271e",
+        "color": "#e9d7af",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4,
+        "w": 260,
+        "h": 120,
+        "font_size": 72,
+        "rotation": -7,
+        "sfx_style": "outline"
+      },
+      "recommended_usage": "Plotse alarmtoon of schok",
+      "editable": true,
+      "source": "original_vector_v2_2"
+    },
+    {
+      "id": "sfx_echo_fade",
+      "index": 86,
+      "label": "Echo Fade",
+      "kind": "sfx",
+      "group": "Dynamic SFX",
+      "family": "lettering",
+      "shape": {
+        "base": "text",
+        "line": "solid"
+      },
+      "tail": {
+        "type": "none",
+        "width": 0,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "fill": "#f6eedc",
+        "stroke": "#50352a",
+        "color": "#caa56f",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4,
+        "w": 290,
+        "h": 130,
+        "font_size": 58,
+        "rotation": -10,
+        "sfx_style": "whisper"
+      },
+      "recommended_usage": "Echo, wegstervend geluid, fluisterende reflectie",
+      "editable": true,
+      "source": "original_vector_v2_2"
+    },
+    {
+      "id": "sfx_slash_angle",
+      "index": 87,
+      "label": "Slash Angle",
+      "kind": "sfx",
+      "group": "Dynamic SFX",
+      "family": "lettering",
+      "shape": {
+        "base": "text",
+        "line": "solid"
+      },
+      "tail": {
+        "type": "none",
+        "width": 0,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "fill": "#f6eedc",
+        "stroke": "#35271e",
+        "color": "#f2e7c8",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4,
+        "w": 280,
+        "h": 110,
+        "font_size": 78,
+        "rotation": -18,
+        "sfx_style": "brush"
+      },
+      "recommended_usage": "Snelle impact of zwiepende actie",
+      "editable": true,
+      "source": "original_vector_v2_2"
+    },
+    {
+      "id": "sfx_rumble_block",
+      "index": 88,
+      "label": "Rumble Block",
+      "kind": "sfx",
+      "group": "Dynamic SFX",
+      "family": "lettering",
+      "shape": {
+        "base": "text",
+        "line": "solid"
+      },
+      "tail": {
+        "type": "none",
+        "width": 0,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "fill": "#f6eedc",
+        "stroke": "#2d211b",
+        "color": "#d2ad75",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4,
+        "w": 320,
+        "h": 138,
+        "font_size": 64,
+        "rotation": 0,
+        "sfx_style": "heavy"
+      },
+      "recommended_usage": "Diepe dreun, gerommel, zware impact",
+      "editable": true,
+      "source": "original_vector_v2_2"
+    },
+    {
+      "id": "sfx_urgent_tall",
+      "index": 89,
+      "label": "Urgent Tall",
+      "kind": "sfx",
+      "group": "Dynamic SFX",
+      "family": "lettering",
+      "shape": {
+        "base": "text",
+        "line": "solid"
+      },
+      "tail": {
+        "type": "none",
+        "width": 0,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "fill": "#f6eedc",
+        "stroke": "#35271e",
+        "color": "#f0e4c1",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4,
+        "w": 250,
+        "h": 160,
+        "font_size": 72,
+        "rotation": 4,
+        "sfx_style": "tall"
+      },
+      "recommended_usage": "Verticale uitroep of plots besef",
+      "editable": true,
+      "source": "original_vector_v2_2"
+    },
+    {
+      "id": "sfx_fragile_scratch",
+      "index": 90,
+      "label": "Fragile Scratch",
+      "kind": "sfx",
+      "group": "Dynamic SFX",
+      "family": "lettering",
+      "shape": {
+        "base": "text",
+        "line": "solid"
+      },
+      "tail": {
+        "type": "none",
+        "width": 0,
+        "count": 0,
+        "curve": 0
+      },
+      "defaults": {
+        "fill": "#f6eedc",
+        "stroke": "#4d372a",
+        "color": "#dcc7a3",
+        "opacity": 1.0,
+        "stroke_width": 2.6,
+        "fill_opacity": 1.0,
+        "ink_style": "quill",
+        "ink_roughness": 0.08,
+        "tail_curve": 0.4,
+        "w": 270,
+        "h": 122,
+        "font_size": 60,
+        "rotation": -6,
+        "sfx_style": "scratch"
+      },
+      "recommended_usage": "Kwetsbaar, nerveus, krassend geluid",
+      "editable": true,
+      "source": "original_vector_v2_2"
+    }
+  ]
+}

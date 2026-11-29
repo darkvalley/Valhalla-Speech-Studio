@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "library": "Valhalla Speech Studio v2.3",
+  "coordinate_system": "width1000",
+  "elements": [
+    {
+      "id": "merge_demo_01",
+      "kind": "speech",
+      "x": 160,
+      "y": 85,
+      "w": 300,
+      "h": 154,
+      "text": "I speak first",
+      "preset_id": "speech_classic_oval",
+      "fill": "#f6eedc",
+      "stroke": "#50352a",
+      "color": "#32251f",
+      "font": "serif",
+      "font_size": 32,
+      "opacity": 1,
+      "fill_opacity": 1,
+      "stroke_width": 2.6,
+      "tail_points": [
+        {
+          "x": 208,
+          "y": 341,
+          "width": 0.085,
+          "anchor": 0.27
+        }
+      ]
+    },
+    {
+      "id": "merge_demo_02",
+      "kind": "speech",
+      "x": 355,
+      "y": 123,
+      "w": 310,
+      "h": 153,
+      "text": "I speak second",
+      "preset_id": "speech_classic_oval",
+      "fill": "#f6eedc",
+      "stroke": "#50352a",
+      "color": "#32251f",
+      "font": "serif",
+      "font_size": 32,
+      "opacity": 1,
+      "fill_opacity": 1,
+      "stroke_width": 2.6,
+      "tail_points": [
+        {
+          "x": 624,
+          "y": 348,
+          "width": 0.085,
+          "anchor": 0.61
+        }
+      ],
+      "merge_with": "merge_demo_01"
+    }
+  ]
+}

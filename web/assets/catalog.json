@@ -1,0 +1,1315 @@
+{
+  "version": 3,
+  "styles": [
+    {
+      "id": "sfx_pop_words_01",
+      "label": "OH! · 01",
+      "category": "sfx",
+      "file": "web/assets/styles/sfx_pop_words_01.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 1,
+      "aspect": 1.219,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "sfx_pop_words_02",
+      "label": "WOW! · 02",
+      "category": "sfx",
+      "file": "web/assets/styles/sfx_pop_words_02.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 2,
+      "aspect": 1.126,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "sfx_pop_words_03",
+      "label": "WHAM! · 03",
+      "category": "sfx",
+      "file": "web/assets/styles/sfx_pop_words_03.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 3,
+      "aspect": 1.843,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "sfx_pop_words_04",
+      "label": "BANG! · 04",
+      "category": "sfx",
+      "file": "web/assets/styles/sfx_pop_words_04.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 4,
+      "aspect": 1.105,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "sfx_pop_words_05",
+      "label": "OMG! · 05",
+      "category": "sfx",
+      "file": "web/assets/styles/sfx_pop_words_05.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 5,
+      "aspect": 1.455,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "sfx_pop_words_06",
+      "label": "OUCH! · 06",
+      "category": "sfx",
+      "file": "web/assets/styles/sfx_pop_words_06.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 6,
+      "aspect": 1.031,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "sfx_pop_words_07",
+      "label": "CRASH! · 07",
+      "category": "sfx",
+      "file": "web/assets/styles/sfx_pop_words_07.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 7,
+      "aspect": 1.486,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "sfx_pop_words_08",
+      "label": "BOOM! · 08",
+      "category": "sfx",
+      "file": "web/assets/styles/sfx_pop_words_08.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 8,
+      "aspect": 0.966,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "sfx_pop_words_09",
+      "label": "COOL! · 09",
+      "category": "sfx",
+      "file": "web/assets/styles/sfx_pop_words_09.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 9,
+      "aspect": 1.209,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "sfx_pop_words_10",
+      "label": "POW! · 10",
+      "category": "sfx",
+      "file": "web/assets/styles/sfx_pop_words_10.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 10,
+      "aspect": 1.194,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "sfx_pop_words_11",
+      "label": "YEAH! · 11",
+      "category": "sfx",
+      "file": "web/assets/styles/sfx_pop_words_11.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 11,
+      "aspect": 1.382,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "sfx_pop_words_12",
+      "label": "OOPS! · 12",
+      "category": "sfx",
+      "file": "web/assets/styles/sfx_pop_words_12.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 12,
+      "aspect": 1.084,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_01",
+      "label": "Music note · 01",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_01.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 1,
+      "aspect": 0.656,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_02",
+      "label": "Impact flash · 02",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_02.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 2,
+      "aspect": 1.5,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_03",
+      "label": "Impact flash · 03",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_03.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 3,
+      "aspect": 1.031,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_04",
+      "label": "Sharp movement · 04",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_04.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 4,
+      "aspect": 0.583,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_05",
+      "label": "Sharp movement · 05",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_05.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 5,
+      "aspect": 0.674,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_06",
+      "label": "Sharp movement · 06",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_06.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 6,
+      "aspect": 1.042,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_07",
+      "label": "Impact flash · 07",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_07.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 7,
+      "aspect": 2.089,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_08",
+      "label": "Ink impact · 08",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_08.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 8,
+      "aspect": 1.108,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_09",
+      "label": "Ink impact · 09",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_09.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 9,
+      "aspect": 1.096,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_10",
+      "label": "Sharp movement · 10",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_10.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 10,
+      "aspect": 1.392,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_11",
+      "label": "Sharp movement · 11",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_11.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 11,
+      "aspect": 0.874,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_12",
+      "label": "Speed slash · 12",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_12.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 12,
+      "aspect": 0.832,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_13",
+      "label": "Speed slash · 13",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_13.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 13,
+      "aspect": 0.532,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_14",
+      "label": "Sharp movement · 14",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_14.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 14,
+      "aspect": 1.084,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_15",
+      "label": "Dust puffs · 15",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_15.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 15,
+      "aspect": 1.671,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_16",
+      "label": "Speed slash · 16",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_16.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 16,
+      "aspect": 0.312,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_19",
+      "label": "Radiating impact · 19",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_19.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 19,
+      "aspect": 3.053,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_20",
+      "label": "Ground impact · 20",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_20.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 20,
+      "aspect": 1.758,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_21",
+      "label": "Ground impact · 21",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_21.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 21,
+      "aspect": 3.371,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_22",
+      "label": "Ground impact · 22",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_22.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 22,
+      "aspect": 5.273,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_23",
+      "label": "Ground impact · 23",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_23.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 23,
+      "aspect": 3.688,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_24",
+      "label": "Radiating impact · 24",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_24.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 24,
+      "aspect": 1.365,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_25",
+      "label": "Speed slash · 25",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_25.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 25,
+      "aspect": 0.845,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_26",
+      "label": "Radiating impact · 26",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_26.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 26,
+      "aspect": 1.318,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_27",
+      "label": "Radiating impact · 27",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_27.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 27,
+      "aspect": 1.562,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_28",
+      "label": "Radiating impact · 28",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_28.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 28,
+      "aspect": 1.486,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_29",
+      "label": "Speed slash · 29",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_29.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 29,
+      "aspect": 0.977,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_30",
+      "label": "Radiating impact · 30",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_30.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 30,
+      "aspect": 0.959,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_31",
+      "label": "Radiating impact · 31",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_31.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 31,
+      "aspect": 1.318,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_32",
+      "label": "Radiating impact · 32",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_32.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 32,
+      "aspect": 1.233,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_33",
+      "label": "Impact flash · 33",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_33.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 33,
+      "aspect": 1.422,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_34",
+      "label": "Sharp movement · 34",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_34.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 34,
+      "aspect": 0.598,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_35",
+      "label": "Impact flash · 35",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_35.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 35,
+      "aspect": 1.639,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_36",
+      "label": "Impact flash · 36",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_36.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 36,
+      "aspect": 1.581,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_37",
+      "label": "Sharp movement · 37",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_37.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 37,
+      "aspect": 0.612,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "effects_action_marks_38",
+      "label": "Speed slash · 38",
+      "category": "effects",
+      "file": "web/assets/styles/effects_action_marks_38.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 38,
+      "aspect": 1.427,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_01",
+      "label": "Confusion · 01",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_01.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 1,
+      "aspect": 0.814,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_02",
+      "label": "Surprise · 02",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_02.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 2,
+      "aspect": 0.839,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_03",
+      "label": "Warning · 03",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_03.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 3,
+      "aspect": 0.415,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_04",
+      "label": "Shock · 04",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_04.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 4,
+      "aspect": 0.818,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_05",
+      "label": "Disbelief · 05",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_05.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 5,
+      "aspect": 0.692,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_06",
+      "label": "Surprise · 06",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_06.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 6,
+      "aspect": 0.585,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_07",
+      "label": "Disbelief · 07",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_07.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 7,
+      "aspect": 0.952,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_08",
+      "label": "Alarm · 08",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_08.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 8,
+      "aspect": 0.838,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_09",
+      "label": "Exclamation · 09",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_09.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 9,
+      "aspect": 0.357,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_10",
+      "label": "Question · 10",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_10.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 10,
+      "aspect": 0.85,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_11",
+      "label": "Emphasis · 11",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_11.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 11,
+      "aspect": 0.845,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_12",
+      "label": "Embarrassment hatch · 12",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_12.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 12,
+      "aspect": 1.0,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_13",
+      "label": "Anger marks · 13",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_13.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 13,
+      "aspect": 1.164,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_14",
+      "label": "Anger marks · 14",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_14.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 14,
+      "aspect": 0.949,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_15",
+      "label": "Gloom lines · 15",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_15.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 15,
+      "aspect": 0.768,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_16",
+      "label": "Uneasy waves · 16",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_16.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 16,
+      "aspect": 0.716,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_17",
+      "label": "Frustration scribble · 17",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_17.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 17,
+      "aspect": 0.844,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_18",
+      "label": "Embarrassment hatch · 18",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_18.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 18,
+      "aspect": 0.973,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_19",
+      "label": "Sweat drops · 19",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_19.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 19,
+      "aspect": 0.827,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_20",
+      "label": "Emphasis · 20",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_20.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 20,
+      "aspect": 0.92,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_21",
+      "label": "Nervous bounce · 21",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_21.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 21,
+      "aspect": 1.475,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_22",
+      "label": "Dizzy swirl · 22",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_22.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 22,
+      "aspect": 1.681,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_23",
+      "label": "Uneasy motion · 23",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_23.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 23,
+      "aspect": 1.942,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_24",
+      "label": "Motion accent · 24",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_24.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 24,
+      "aspect": 1.635,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_expressions_25",
+      "label": "Dizzy swirl · 25",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_expressions_25.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 25,
+      "aspect": 1.421,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_01",
+      "label": "Cross-hatching · 01",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_01.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 1,
+      "aspect": 0.979,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_02",
+      "label": "Cross-hatching · 02",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_02.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 2,
+      "aspect": 0.957,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_03",
+      "label": "Puff · 03",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_03.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 3,
+      "aspect": 1.209,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_04",
+      "label": "Brush emphasis · 04",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_04.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 4,
+      "aspect": 1.06,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_05",
+      "label": "Idea lightbulb · 05",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_05.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 5,
+      "aspect": 0.985,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_06",
+      "label": "Sweat · 06",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_06.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 6,
+      "aspect": 0.646,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_07",
+      "label": "Dread · 07",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_07.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 7,
+      "aspect": 1.16,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_08",
+      "label": "Spiral agitation · 08",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_08.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 8,
+      "aspect": 0.77,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_09",
+      "label": "Electric irritation · 09",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_09.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 9,
+      "aspect": 1.091,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_10",
+      "label": "Spiral agitation · 10",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_10.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 10,
+      "aspect": 0.917,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_11",
+      "label": "Dizzy cross · 11",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_11.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 11,
+      "aspect": 0.842,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_12",
+      "label": "Stars and sparks · 12",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_12.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 12,
+      "aspect": 1.548,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_13",
+      "label": "Puff · 13",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_13.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 13,
+      "aspect": 0.903,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_14",
+      "label": "Stars and sparks · 14",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_14.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 14,
+      "aspect": 0.833,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_15",
+      "label": "Stars and sparks · 15",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_15.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 15,
+      "aspect": 0.866,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_16",
+      "label": "Floating bubbles · 16",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_16.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 16,
+      "aspect": 1.0,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_17",
+      "label": "Spiral agitation · 17",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_17.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 17,
+      "aspect": 0.868,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_18",
+      "label": "Stars and sparks · 18",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_18.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 18,
+      "aspect": 1.062,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_19",
+      "label": "Rose · 19",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_19.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 19,
+      "aspect": 1.045,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_20",
+      "label": "Cross-hatching · 20",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_20.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 20,
+      "aspect": 0.94,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_21",
+      "label": "Brush emphasis · 21",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_21.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 21,
+      "aspect": 1.128,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_22",
+      "label": "Brush emphasis · 22",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_22.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 22,
+      "aspect": 1.65,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_23",
+      "label": "Brush emphasis · 23",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_23.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 23,
+      "aspect": 1.159,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_24",
+      "label": "Gesture bracket · 24",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_24.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 24,
+      "aspect": 0.701,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_25",
+      "label": "Shivering · 25",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_25.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 25,
+      "aspect": 1.032,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_26",
+      "label": "Brush emphasis · 26",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_26.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 26,
+      "aspect": 1.0,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_27",
+      "label": "Brush emphasis · 27",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_27.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 27,
+      "aspect": 1.224,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_28",
+      "label": "Brush emphasis · 28",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_28.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 28,
+      "aspect": 0.965,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_29",
+      "label": "Gesture bracket · 29",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_29.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 29,
+      "aspect": 0.716,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_30",
+      "label": "Gesture bracket · 30",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_30.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 30,
+      "aspect": 0.373,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_31",
+      "label": "Brush flutter · 31",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_31.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 31,
+      "aspect": 1.062,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_32",
+      "label": "Brush flutter · 32",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_32.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 32,
+      "aspect": 1.173,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_33",
+      "label": "Brush flutter · 33",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_33.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 33,
+      "aspect": 1.115,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_34",
+      "label": "Brush emphasis · 34",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_34.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 34,
+      "aspect": 0.912,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_35",
+      "label": "Brush emphasis · 35",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_35.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 35,
+      "aspect": 0.893,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_36",
+      "label": "Brush flutter · 36",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_36.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 36,
+      "aspect": 0.982,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_37",
+      "label": "Brush flutter · 37",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_37.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 37,
+      "aspect": 1.871,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_38",
+      "label": "Brush flutter · 38",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_38.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 38,
+      "aspect": 1.089,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_39",
+      "label": "Brush flutter · 39",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_39.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 39,
+      "aspect": 0.632,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "symbols_manga_marks_40",
+      "label": "Brush flutter · 40",
+      "category": "symbols",
+      "file": "web/assets/styles/symbols_manga_marks_40.png",
+      "source": "original_valhalla_procedural_ink",
+      "index": 40,
+      "aspect": 0.567,
+      "cut_method": "independently_drawn_raster"
+    },
+    {
+      "id": "motion_speedlines_horizontal",
+      "label": "Speed lines horizontal",
+      "category": "motion",
+      "file": "web/assets/styles/motion_speedlines_horizontal.png",
+      "source": "generated_v2_2",
+      "index": 1,
+      "aspect": 2.56,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "motion_speedlines_vertical",
+      "label": "Speed lines vertical",
+      "category": "motion",
+      "file": "web/assets/styles/motion_speedlines_vertical.png",
+      "source": "generated_v2_2",
+      "index": 2,
+      "aspect": 0.43,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "motion_focus_burst",
+      "label": "Focus burst",
+      "category": "motion",
+      "file": "web/assets/styles/motion_focus_burst.png",
+      "source": "generated_v2_2",
+      "index": 3,
+      "aspect": 1.0,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "motion_swoosh_arc",
+      "label": "Swoosh arc",
+      "category": "motion",
+      "file": "web/assets/styles/motion_swoosh_arc.png",
+      "source": "generated_v2_2",
+      "index": 4,
+      "aspect": 2.0,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "motion_vibration",
+      "label": "Vibration lines",
+      "category": "motion",
+      "file": "web/assets/styles/motion_vibration.png",
+      "source": "generated_v2_2",
+      "index": 5,
+      "aspect": 1.0,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "motion_rotation_trail",
+      "label": "Rotation trail",
+      "category": "motion",
+      "file": "web/assets/styles/motion_rotation_trail.png",
+      "source": "generated_v2_2",
+      "index": 6,
+      "aspect": 1.0,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "motion_afterimage_echo",
+      "label": "Afterimage echo",
+      "category": "motion",
+      "file": "web/assets/styles/motion_afterimage_echo.png",
+      "source": "generated_v2_2",
+      "index": 7,
+      "aspect": 0.857,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "motion_shockwave",
+      "label": "Shockwave rings",
+      "category": "motion",
+      "file": "web/assets/styles/motion_shockwave.png",
+      "source": "generated_v2_2",
+      "index": 8,
+      "aspect": 1.0,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "emotion_sweat_drop",
+      "label": "Sweat drop",
+      "category": "emotion",
+      "file": "web/assets/styles/emotion_sweat_drop.png",
+      "source": "generated_v2_2",
+      "index": 1,
+      "aspect": 0.692,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "emotion_sweat_pair",
+      "label": "Sweat drops pair",
+      "category": "emotion",
+      "file": "web/assets/styles/emotion_sweat_pair.png",
+      "source": "generated_v2_2",
+      "index": 2,
+      "aspect": 1.182,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "emotion_surprise_rays",
+      "label": "Surprise rays",
+      "category": "emotion",
+      "file": "web/assets/styles/emotion_surprise_rays.png",
+      "source": "generated_v2_2",
+      "index": 3,
+      "aspect": 1.636,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "emotion_anger_spikes",
+      "label": "Anger spikes",
+      "category": "emotion",
+      "file": "web/assets/styles/emotion_anger_spikes.png",
+      "source": "generated_v2_2",
+      "index": 4,
+      "aspect": 1.333,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "emotion_dizzy_spiral",
+      "label": "Dizzy spiral",
+      "category": "emotion",
+      "file": "web/assets/styles/emotion_dizzy_spiral.png",
+      "source": "generated_v2_2",
+      "index": 5,
+      "aspect": 1.0,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "emotion_gloom_lines",
+      "label": "Gloom lines",
+      "category": "emotion",
+      "file": "web/assets/styles/emotion_gloom_lines.png",
+      "source": "generated_v2_2",
+      "index": 6,
+      "aspect": 0.765,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "emotion_hearts",
+      "label": "Heart cluster",
+      "category": "emotion",
+      "file": "web/assets/styles/emotion_hearts.png",
+      "source": "generated_v2_2",
+      "index": 7,
+      "aspect": 1.28,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "emotion_embarrassed_blush",
+      "label": "Embarrassed blush",
+      "category": "emotion",
+      "file": "web/assets/styles/emotion_embarrassed_blush.png",
+      "source": "generated_v2_2",
+      "index": 8,
+      "aspect": 1.25,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "emotion_question_swirl",
+      "label": "Question swirl",
+      "category": "emotion",
+      "file": "web/assets/styles/emotion_question_swirl.png",
+      "source": "generated_v2_2",
+      "index": 9,
+      "aspect": 0.688,
+      "cut_method": "procedural"
+    },
+    {
+      "id": "emotion_pulse",
+      "label": "Pulse ring",
+      "category": "emotion",
+      "file": "web/assets/styles/emotion_pulse.png",
+      "source": "generated_v2_2",
+      "index": 10,
+      "aspect": 1.0,
+      "cut_method": "procedural"
+    }
+  ]
+}

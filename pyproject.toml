@@ -1,0 +1,17 @@
+[project]
+name = "valhalla-speech-studio"
+description = "Editable comic balloons, captions, lettering and effects inside ComfyUI."
+version = "2.4.7"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/darkvalley/Valhalla-Speech-Studio"
+Documentation = "https://github.com/darkvalley/Valhalla-Speech-Studio#readme"
+"Bug Tracker" = "https://github.com/darkvalley/Valhalla-Speech-Studio/issues"
+
+[tool.comfy]
+PublisherId = "darkvalley"
+DisplayName = "Valhalla Speech Studio"
+Icon = "https://raw.githubusercontent.com/darkvalley/Valhalla-Speech-Studio/main/assets/icon.svg"
+Banner = "https://raw.githubusercontent.com/darkvalley/Valhalla-Speech-Studio/main/assets/banner.svg"

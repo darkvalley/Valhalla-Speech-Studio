@@ -1,0 +1,7 @@
+.github/
+docs/
+tests/
+previews/
+assets/
+CHANGELOG.md
+tools/
