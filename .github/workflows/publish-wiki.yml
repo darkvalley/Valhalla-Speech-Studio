@@ -1,0 +1,45 @@
+name: Publish Speech Studio Wiki
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/wiki/**'
+      - '.github/workflows/publish-wiki.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: speech-studio-wiki
+  cancel-in-progress: false
+jobs:
+  publish-wiki:
+    if: github.repository == 'darkvalley/Valhalla-Speech-Studio' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Synchronize Speech Studio Wiki
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          pages=(Home.md Installation-and-Updating.md Quick-Start.md Editor-Guide.md Balloons-and-Tails.md Styles-and-Effects.md Workflows-and-Outputs.md Troubleshooting.md License-and-Support.md Changelog.md _Sidebar.md _Footer.md)
+          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "${GH_TOKEN}" | base64 -w 0)"
+          if ! git -c "http.https://github.com/.extraheader=${auth}" clone --quiet "https://github.com/${GITHUB_REPOSITORY}.wiki.git" wiki; then
+            echo '::error::Cannot clone Wiki. If not initialized, create the first Home page in the repository Wiki tab, then rerun.'
+            exit 1
+          fi
+          cp -- "${pages[@]/#/docs/wiki/}" wiki/
+          git -C wiki config user.name 'github-actions[bot]'
+          git -C wiki config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C wiki add -- "${pages[@]}"
+          if git -C wiki diff --cached --quiet; then
+            echo 'Wiki already up to date.'
+          else
+            git -C wiki commit -m 'Publish Valhalla Speech Studio user guide'
+            git -c "http.https://github.com/.extraheader=${auth}" -C wiki push origin HEAD
+          fi
+          git -C wiki log -1 --oneline
