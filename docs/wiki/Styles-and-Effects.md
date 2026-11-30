@@ -2,7 +2,7 @@
 
 [Home](Home) · [Editor guide](Editor-Guide) · [Balloons and tails](Balloons-and-Tails)
 
-The v2.8.0 release includes 90 editable lettering presets, 128 vector effects and 131 raster effects. Vector balloons are not flattened images; raster stamps are supplied transparent image assets that can be positioned and transformed.
+The v2.8.3 release includes 90 editable lettering presets, 128 vector effects and 131 raster effects. Vector balloons are not flattened images; raster stamps are supplied transparent image assets that can be positioned and transformed.
 
 ## Editable vector presets
 
@@ -60,24 +60,19 @@ The five effect galleries contain 128 independently designed vectors:
 
 Drag a **VECTOR · DRAG** tile onto the image. In manual mode, select the effect to access gold diamonds (move an entire path), blue points (reshape a selected component) and an orange text anchor (Shift-drag to move the optional sound word). Double-click a selected path to add a node; right-click a blue node to delete it. Use the component list to select overlapping paths. The Properties panel can add, duplicate, delete and reset components, change fill modes, path closure, smoothness, ink width and opacity.
 
-The following galleries use the actual native-resolution renderer:
-
-
-
-
-
-
 Import the [ten-effect example layout](https://github.com/darkvalley/Valhalla-Speech-Studio/blob/main/examples/06_VECTOR_EFFECTS_Layout.json) over a 16:9 image to experiment with individual components and independent SFX text. All render geometry is stored in layout JSON; editor-only guides are never rendered. The original geometry is authored procedurally without stock or traced art.
 
 ## Motion Designer
 
 Filter Motion lines by Speed, Impact, Trailing, Tremor & ghost or Background motion. Place one of 30 vector designs. Move the orange origin and blue guide points on the canvas; path designs allow adding or removing route points. Change density, length, spread, thickness, taper, variation, fade, seed and specialized family inputs in Properties. Choose a quick ink style. Enable **Protect face / subject** and position the green elliptical exclusion zone. Select **Edit individual components** to switch to manual node editing; **Enable / rebuild Motion Designer** replaces paths (Undo restores them). Old layouts open in manual mode with their geometry unchanged.
 
+Try the [six-effect Motion Designer example layout](https://github.com/darkvalley/Valhalla-Speech-Studio/blob/main/examples/07_MOTION_DESIGNER_Layout.json).
 
 ## Expression symbols
 
 Choose one of six families in the gallery: Attention & emphasis, Surprise & alarm, Stress & agitation, Joy & affection, Hesitation & thought, Gesture & punctuation. All 48 original vectors, including 32 new designs, support drag/drop and individual component editing.
 
+Try the [expression, lettering background and connector example layout](https://github.com/darkvalley/Valhalla-Speech-Studio/blob/main/examples/08_EXPRESSION_BACKGROUND_CONNECTOR_Layout.json).
 
 ## Raster effect library
 
@@ -106,9 +101,13 @@ For attribution and asset provenance, see [License and support](License-and-Supp
 
 Click **Aa · Free lettering** for text without a balloon. Pick one of seven editable paths and five size profiles; drag numbered points or double-click the guide to add a point. Right-click a point to delete it. Use start/middle/end sizes for custom gradients and select individual letters for size, stretch, rotation and offset. Shift-drag moves a single letter. Choose path-following or upright letters, optional automatic fitting, text color, outline and opacity. The editor-only guides do not render.
 
+### Background shape
 
+Under **Background & outline**, choose one of three modes:
 
-### Letter-following background
+- **None** — text only.
+- **Follow letter contours** — the fill and outline closely follow individual transformed glyphs; overlapping contours fuse without internal borders.
+- **Follow path contour** — a continuous adaptive-width ribbon along the path, including spaces between letters. Each magenta grip resizes an individual letter and its local contour; independently draggable orange S/E grips create curved or straight pointed ends.
 
-Under **Letter-following background**, choose **Follow letter contours**. Set independent fill and border colors, opacities, margin and border width. The contour follows each letter's size, rotation and stretch; overlapping contours fuse, so internal borders disappear. Existing free lettering stays transparent unless the user enables the option.
+Set independent fill and border colors, opacities, margin and border width. Existing free lettering stays transparent unless the user enables the option. See [direct contour resize and smooth tips](Editor-Guide#direct-contour-resize-and-smooth-tips-v283) for the illustrated guide and editable example.
 

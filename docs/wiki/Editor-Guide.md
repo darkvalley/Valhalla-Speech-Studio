@@ -83,4 +83,18 @@ Choose **Background shape** under **Background & outline**: None, Follow letter 
 
 **Pointed path ends (v2.8.2):** drag the orange S/E diamonds to sharpen either end independently, without moving the lettering or the blue path points. Right-click a diamond, drag it back inward, or use the Round start/end controls to reset.
 
-**Direct contour resize (v2.8.3):** drag either magenta handle around a visible letter to resize it without reflowing the other glyphs. Its local path-contour width follows. Right-click to reset that glyph. Orange end tips have curved tangent shoulders and independent outline opacity; Tip curvature adjusts the transition (0 restores straight tips).
+### Direct contour resize and smooth tips (v2.8.3)
+
+1. Add **Aa · Free lettering**, enter text and select the lettering object.
+2. In **Background & outline**, choose **Follow path contour** for a continuous ribbon.
+3. Drag the magenta upper or lower handle attached to a letter outward to enlarge it, or inward to shrink it. Both glyph size and local contour width follow. Other letters keep their position and size; deliberate overlap is possible.
+4. Right-click a magenta handle to reset that letter's contour resize, or adjust **Contour resize × (no reflow)** in the selected-letter inspector. **Letter size × (reflow)** remains available for resizing with redistributed spacing.
+5. Drag the orange **S** or **E** diamond beyond the rounded end to create a pointed tip. Adjust **Tip curvature** from 0 (straight shoulders) to 1 (smooth curved shoulders). Right-click the orange handle or use **Round start/end** to restore the rounded cap.
+
+The blue path nodes move the lettering baseline; the magenta nodes change individual size, and the orange nodes shape the endpoints. All changes support Undo/Redo and JSON save/reopen. The background keeps its independently adjustable margin, color, outline and opacity. Guides are editor-only.
+
+![Actual native lettering render with editor grip guides above; individual first O enlarged and H reduced below. Both ends taper into smooth points.](https://raw.githubusercontent.com/darkvalley/Valhalla-Speech-Studio/main/previews/speech-studio-contour-resize.png)
+
+*Top: editor guide with per-letter magenta grips; bottom: rendered result after resizing two letters independently. The final image contains no editor handles.*
+
+Try the [editable v2.8.3 example layout](https://github.com/darkvalley/Valhalla-Speech-Studio/blob/main/examples/11_FREE_LETTERING_CONTOUR_RESIZE_Layout.json) by downloading the JSON and importing it in the editor.

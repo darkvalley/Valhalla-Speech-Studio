@@ -23,11 +23,17 @@ Valhalla Speech Studio is a standalone custom node for adding speech balloons, t
 |---|---|
 | Integrated studio | Visual editor inside the existing ComfyUI browser tab |
 | Editable vector library | 90 speech, thought, caption/narration and lettered SFX presets |
-| Editable vector effects | 84 original component-editable SFX, action, motion, emotion and expression vectors |
+| Editable vector effects | 128 original component-editable SFX, action, motion, emotion and expression vectors |
 | Raster effect library | 131 SFX, action, motion, emotion and symbol assets |
 | Flexible lettering | Movable tails, bend points, merged contours, opacity and typography |
+| Free lettering | Editable paths, individual letter sizes, contour backgrounds and smooth pointed ends |
+| Motion Designer | 30 parametrically editable motion-line designs |
 | Three outputs | Composite image, lettering layer and lettering mask |
 | Model-free rendering | No additional AI models or image generation required |
+
+## New in v2.8.3
+
+Drag the magenta upper or lower grip of any visible free-text letter to change its size and its local background contour without shifting other letters. Pull the orange S/E diamonds into smooth pointed ends. See the [editor guide](Editor-Guide#direct-contour-resize-and-smooth-tips-v283) for the controls and a rendered demonstration.
 
 ## See the renderer in action
 
