@@ -28,7 +28,13 @@ Valhalla Speech Studio is a standalone custom node for adding speech balloons, t
 | Three outputs | Composite image, lettering layer and lettering mask |
 | Model-free rendering | No additional AI models or image generation required |
 
-![Speech and caption presets](https://raw.githubusercontent.com/darkvalley/Valhalla-Speech-Studio/main/previews/THE_EMPIRE_V2_Speech_and_Captions_Preview.jpg)
+## See the renderer in action
+
+Compare a straight tail with one, two and three authored bend points. All four balloons below are rendered by Speech Studio itself.
+
+![Rendered speech balloon tails with zero to three bend points](https://raw.githubusercontent.com/darkvalley/Valhalla-Speech-Studio/main/previews/speech-studio-tail-bends.png)
+
+See more rendered examples in [Balloons and tails](Balloons-and-Tails) and [Styles and effects](Styles-and-Effects).
 
 ## Resources
 

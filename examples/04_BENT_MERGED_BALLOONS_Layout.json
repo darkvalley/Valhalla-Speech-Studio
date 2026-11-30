@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "library": "Valhalla Speech Studio v2.4.7",
+  "coordinate_system": "width1000",
+  "elements": [
+    {
+      "id": "left",
+      "kind": "speech",
+      "preset_id": "speech_classic_oval",
+      "text": "Wait!",
+      "x": 80,
+      "y": 40,
+      "w": 470,
+      "h": 175,
+      "tail_points": [
+        {
+          "x": 175,
+          "y": 455,
+          "anchor": 0.84,
+          "width": 0.065,
+          "bend_points": [
+            {
+              "x": 150,
+              "y": 302,
+              "t": 0.48
+            }
+          ]
+        }
+      ],
+      "font": "serif",
+      "font_size": 51,
+      "fill": "#fff2d8",
+      "stroke": "#3d271c",
+      "color": "#30251c",
+      "stroke_width": 5,
+      "opacity": 1,
+      "fill_opacity": 1,
+      "ink_style": "quill",
+      "ink_roughness": 0.08,
+      "tail_curve": 0.4
+    },
+    {
+      "id": "right",
+      "kind": "speech",
+      "preset_id": "speech_whisper_cloud",
+      "text": "Listen!",
+      "x": 420,
+      "y": 70,
+      "w": 490,
+      "h": 178,
+      "tail_points": [
+        {
+          "x": 850,
+          "y": 455,
+          "anchor": 0.64,
+          "width": 0.055,
+          "bend_points": [
+            {
+              "x": 855,
+              "y": 300,
+              "t": 0.48
+            },
+            {
+              "x": 800,
+              "y": 390,
+              "t": 0.78
+            }
+          ]
+        }
+      ],
+      "font": "serif",
+      "font_size": 52,
+      "fill": "#fff2d8",
+      "stroke": "#3d271c",
+      "color": "#30251c",
+      "stroke_width": 5,
+      "opacity": 1,
+      "fill_opacity": 1,
+      "ink_style": "fine",
+      "ink_roughness": 0.19,
+      "tail_curve": 0.4,
+      "outline_style": "dashed",
+      "merge_with": "left"
+    }
+  ]
+}

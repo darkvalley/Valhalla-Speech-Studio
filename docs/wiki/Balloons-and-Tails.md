@@ -20,6 +20,12 @@ Select a specific tail or bend point before pressing Delete or Backspace if you 
 
 Tail shape and width can be adjusted separately from the bend geometry.
 
+### Rendered comparison: zero to three bends
+
+The same body, tail attachment and speaker are used in every panel below. Only the authored bend points change. The numbered gold handles are explanatory annotations; they are not part of the lettering output. Double-click the tail to add a point, then drag it to steer the path.
+
+![Rendered straight tail and tails with one, two and three bend points](https://raw.githubusercontent.com/darkvalley/Valhalla-Speech-Studio/main/previews/speech-studio-tail-bends.png)
+
 ## Merge balloons
 
 Merging is useful for connected speech, extended dialogue and groups of overlapping balloons.
@@ -36,6 +42,14 @@ To separate the group, select one of its members and press **↶ Unmerge groep**
 
 **Tip:** The older linked-balloon/connecting-strip option is separate from a true contour merge. Use merge for overlapping shapes; use a connecting strip for a linked appearance.
 
+### Rendered comparison: independent and merged tails
+
+The examples below show two and three independently directed speech tails, a curved thought-circle trail, and two overlapping balloons combined into a single silhouette while keeping their text and tails editable.
+
+![Rendered two-speaker and three-speaker balloons, curved thought trail and merged balloons](https://raw.githubusercontent.com/darkvalley/Valhalla-Speech-Studio/main/previews/speech-studio-advanced-balloons.png)
+
+**Try it yourself:** Download the raw [merged balloons with bends layout](https://github.com/darkvalley/Valhalla-Speech-Studio/blob/main/examples/04_BENT_MERGED_BALLOONS_Layout.json). Connect a source image, open the Speech Studio editor, and use **Import JSON**. The example uses the 1000-unit reference width and a 1000 × 570 panel composition. Adjust positions for your own artwork.
+
 ## Choose a balloon shape
 
 The following are starting points, not fixed rules:
@@ -49,9 +63,7 @@ The following are starting points, not fixed rules:
 | Multiple speakers | Independently positioned tails or multiple overlapping balloons |
 | Narration | Caption or narration rectangle without a speech tail |
 
-![Hand-ink balloon gallery](https://raw.githubusercontent.com/darkvalley/Valhalla-Speech-Studio/main/previews/THE_EMPIRE_V2_1_Hand_Ink_Gallery.jpg)
-
-![Thought balloon gallery](https://raw.githubusercontent.com/darkvalley/Valhalla-Speech-Studio/main/previews/THE_EMPIRE_V2_Thought_Preview.jpg)
+For real rendered examples of ink, whisper, shout and caption styles, see [Styles and effects](Styles-and-Effects).
 
 ## Readability tips
 
