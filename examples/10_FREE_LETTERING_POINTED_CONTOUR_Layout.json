@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "library": "Valhalla Speech Studio v2.8.2",
+  "coordinate_system": "width1000",
+  "elements": [
+    {
+      "kind": "free_text",
+      "text": "WHOOSH!",
+      "font": "bold",
+      "font_size": 76,
+      "x": 150,
+      "y": 60,
+      "w": 690,
+      "h": 175,
+      "path_points": [
+        [
+          0.1,
+          0.65
+        ],
+        [
+          0.29,
+          0.26
+        ],
+        [
+          0.5,
+          0.36
+        ],
+        [
+          0.73,
+          0.71
+        ],
+        [
+          0.9,
+          0.42
+        ]
+      ],
+      "size_start": 0.5,
+      "size_mid": 1,
+      "size_end": 1.4,
+      "color": "#281a13",
+      "stroke_width": 0,
+      "fill_opacity": 0,
+      "opacity": 1,
+      "outline_opacity": 1,
+      "free_bg_color": "#ffdda1",
+      "free_bg_margin": 12,
+      "free_bg_opacity": 0.85,
+      "free_bg_border": "#62462a",
+      "free_bg_border_width": 3.5,
+      "free_bg_border_opacity": 1,
+      "id": "pointed-start",
+      "free_bg_enabled": "path",
+      "free_bg_start_tip": [
+        -0.2,
+        0.45
+      ]
+    },
+    {
+      "kind": "free_text",
+      "text": "WHOOSH!",
+      "font": "bold",
+      "font_size": 76,
+      "x": 150,
+      "y": 320,
+      "w": 690,
+      "h": 175,
+      "path_points": [
+        [
+          0.1,
+          0.65
+        ],
+        [
+          0.29,
+          0.26
+        ],
+        [
+          0.5,
+          0.36
+        ],
+        [
+          0.73,
+          0.71
+        ],
+        [
+          0.9,
+          0.42
+        ]
+      ],
+      "size_start": 0.5,
+      "size_mid": 1,
+      "size_end": 1.4,
+      "color": "#281a13",
+      "stroke_width": 0,
+      "fill_opacity": 0,
+      "opacity": 1,
+      "outline_opacity": 1,
+      "free_bg_color": "#ffdda1",
+      "free_bg_margin": 12,
+      "free_bg_opacity": 0.85,
+      "free_bg_border": "#62462a",
+      "free_bg_border_width": 3.5,
+      "free_bg_border_opacity": 1,
+      "id": "two-points",
+      "free_bg_enabled": "path",
+      "free_bg_start_tip": [
+        -0.19,
+        0.42
+      ],
+      "free_bg_end_tip": [
+        0.23,
+        -0.48
+      ]
+    }
+  ]
+}

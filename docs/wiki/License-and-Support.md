@@ -12,7 +12,7 @@ Consult the full license and the [third-party notices](https://github.com/darkva
 
 This project was inspired by [Speech-Bubble-Layer](https://github.com/ukr8b3g-cmyk/Speech-Bubble-Layer) by ukr8b3g-cmyk. Its MIT attribution is preserved in the third-party notices.
 
-The public library consists of original procedural vector presets and original raster effects, including 113 independently redrawn effects and 18 retained procedural assets. Unverified private-development source sheets are not distributed. The asset generator uses an installed DejaVu Sans font; the font files are not bundled.
+The public library consists of original procedural vector presets and original raster effects, including 113 independently redrawn effects and 18 retained procedural assets. Unverified private-development source sheets are not distributed. The vector effects, including 32 additional expression symbols in v2.8.0, are independently authored geometric paths; no reference sheets, stock artwork or traced paths are bundled. Their generator source is included under the project license. This is a provenance statement, not a legal warranty. The asset generator uses an installed DejaVu Sans font; the font files are not bundled.
 
 A special thanks to the ComfyUI community and everyone who takes the time to test, share feedback and help independent projects improve.
 

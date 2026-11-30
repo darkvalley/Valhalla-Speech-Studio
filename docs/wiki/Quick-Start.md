@@ -17,7 +17,7 @@ You can also use any compatible upstream IMAGE output. The optional Valhalla Loc
 
 ## 2. Load the preview
 
-Select your source image and click **↻ Laad aangesloten afbeelding** (Load connected image) on the Speech Studio node.
+Select your source image and click **↻ Load connected image** on the Speech Studio node.
 
 The button tries to load a file-backed image or an available upstream preview without running the complete workflow. If an upstream calculated image is unavailable, Speech Studio asks before performing a targeted execution of the lettering node and its required dependencies.
 
@@ -48,7 +48,7 @@ Everything remains editable in the layout.
 
 ## 5. Save and render
 
-1. Click **Opslaan in node** (Save to node).
+1. Click **Save to node**.
 2. Save the **ComfyUI workflow** itself so that its layout is preserved in `layout_json`.
 3. Run the usual ComfyUI Queue/Run action when you are ready to render.
 4. Save Image writes your finished composite.

@@ -57,7 +57,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Neutrale alledaagse dialoog",
+      "recommended_usage": "Neutral everyday dialogue",
       "editable": true,
       "source": "original_vector"
     },
@@ -101,7 +101,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Korte directe uitspraken",
+      "recommended_usage": "Short, direct statements",
       "editable": true,
       "source": "original_vector"
     },
@@ -145,7 +145,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Langere horizontale dialogen",
+      "recommended_usage": "Longer horizontal dialogue",
       "editable": true,
       "source": "original_vector"
     },
@@ -189,7 +189,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Smalle of verticale composities",
+      "recommended_usage": "Narrow or vertical compositions",
       "editable": true,
       "source": "original_vector"
     },
@@ -233,7 +233,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Zachte moderne dialoog",
+      "recommended_usage": "Soft modern dialogue",
       "editable": true,
       "source": "original_vector"
     },
@@ -277,7 +277,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Strakke goed leesbare dialoog",
+      "recommended_usage": "Clean, easy-to-read dialogue",
       "editable": true,
       "source": "original_vector"
     },
@@ -321,7 +321,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Stabiel uitgelijnde tekst",
+      "recommended_usage": "Consistently aligned text",
       "editable": true,
       "source": "original_vector"
     },
@@ -365,7 +365,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Organische, losse dialoog",
+      "recommended_usage": "Organic, informal dialogue",
       "editable": true,
       "source": "original_vector"
     },
@@ -409,7 +409,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Natuurlijke asymmetrische tekst",
+      "recommended_usage": "Natural, asymmetrical text",
       "editable": true,
       "source": "original_vector"
     },
@@ -453,7 +453,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Klassieke comicballon",
+      "recommended_usage": "Classic comic balloon",
       "editable": true,
       "source": "original_vector"
     },
@@ -497,7 +497,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Verteltekst in strak kader",
+      "recommended_usage": "Narration in a clean frame",
       "editable": true,
       "source": "original_vector"
     },
@@ -541,7 +541,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Zacht vertelkader",
+      "recommended_usage": "Soft narration frame",
       "editable": true,
       "source": "original_vector"
     },
@@ -585,7 +585,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Valhalla vertelstrook",
+      "recommended_usage": "Valhalla-style narration box",
       "editable": true,
       "source": "original_vector"
     },
@@ -629,7 +629,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Historische of herinneringsvertelling",
+      "recommended_usage": "Historical narration or recollection",
       "editable": true,
       "source": "original_vector"
     },
@@ -673,7 +673,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Korte notitie of terzijde",
+      "recommended_usage": "Short note or aside",
       "editable": true,
       "source": "original_vector"
     },
@@ -717,7 +717,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Caption met subtiele spraakstaart",
+      "recommended_usage": "Caption with a subtle speech tail",
       "editable": true,
       "source": "original_vector"
     },
@@ -761,7 +761,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Emotionele of instabiele dialoog",
+      "recommended_usage": "Emotional or unsteady dialogue",
       "editable": true,
       "source": "original_vector"
     },
@@ -805,7 +805,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Spanning en nervositeit",
+      "recommended_usage": "Tension and nervousness",
       "editable": true,
       "source": "original_vector"
     },
@@ -849,7 +849,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Gênante, aarzelende uitspraken",
+      "recommended_usage": "Embarrassed, hesitant remarks",
       "editable": true,
       "source": "original_vector"
     },
@@ -893,7 +893,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Snikken en emotionele spraak",
+      "recommended_usage": "Sobbing and emotional speech",
       "editable": true,
       "source": "original_vector"
     },
@@ -937,7 +937,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Ingehouden boosheid",
+      "recommended_usage": "Suppressed anger",
       "editable": true,
       "source": "original_vector"
     },
@@ -981,7 +981,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Paniek, haast en onrust",
+      "recommended_usage": "Panic, urgency and agitation",
       "editable": true,
       "source": "original_vector"
     },
@@ -1025,7 +1025,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Tedere, zachte dialogen",
+      "recommended_usage": "Tender, gentle dialogue",
       "editable": true,
       "source": "original_vector"
     },
@@ -1069,7 +1069,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Intieme, elegante dialoog",
+      "recommended_usage": "Intimate, elegant dialogue",
       "editable": true,
       "source": "original_vector"
     },
@@ -1113,7 +1113,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Zacht fluisteren",
+      "recommended_usage": "Soft whispering",
       "editable": true,
       "source": "original_vector"
     },
@@ -1157,7 +1157,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Heel zacht spreken",
+      "recommended_usage": "Very quiet speech",
       "editable": true,
       "source": "original_vector"
     },
@@ -1201,7 +1201,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Zachte, bijna gedachte-achtige spraak",
+      "recommended_usage": "Soft, almost thought-like speech",
       "editable": true,
       "source": "original_vector"
     },
@@ -1245,7 +1245,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Geheimzinnig spreken",
+      "recommended_usage": "Secretive speech",
       "editable": true,
       "source": "original_vector"
     },
@@ -1289,7 +1289,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Zachte ademspraak",
+      "recommended_usage": "Soft, breathy speech",
       "editable": true,
       "source": "original_vector"
     },
@@ -1333,7 +1333,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Kwetsbare stem",
+      "recommended_usage": "Fragile voice",
       "editable": true,
       "source": "original_vector"
     },
@@ -1377,7 +1377,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Schreeuw of luide uitroep",
+      "recommended_usage": "Shout or loud exclamation",
       "editable": true,
       "source": "original_vector"
     },
@@ -1421,7 +1421,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Explosieve uitroep",
+      "recommended_usage": "Explosive exclamation",
       "editable": true,
       "source": "original_vector"
     },
@@ -1465,7 +1465,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Waarschuwing of alarm",
+      "recommended_usage": "Warning or alarm",
       "editable": true,
       "source": "original_vector"
     },
@@ -1509,7 +1509,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Plotselinge shock",
+      "recommended_usage": "Sudden shock",
       "editable": true,
       "source": "original_vector"
     },
@@ -1553,7 +1553,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Autoritair bevel",
+      "recommended_usage": "Authoritative command",
       "editable": true,
       "source": "original_vector"
     },
@@ -1597,7 +1597,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Elektrische, gejaagde uitroep",
+      "recommended_usage": "Electric, frantic exclamation",
       "editable": true,
       "source": "original_vector"
     },
@@ -1641,7 +1641,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Spreker buiten het panel",
+      "recommended_usage": "Speaker outside the panel",
       "editable": true,
       "source": "original_vector"
     },
@@ -1685,7 +1685,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Twee sprekers tegelijk",
+      "recommended_usage": "Two simultaneous speakers",
       "editable": true,
       "source": "original_vector"
     },
@@ -1729,7 +1729,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Gezamenlijke uitspraak van een groep",
+      "recommended_usage": "A group speaking together",
       "editable": true,
       "source": "original_vector"
     },
@@ -1773,7 +1773,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Afgebroken of verzwakte woorden",
+      "recommended_usage": "Interrupted or weakened speech",
       "editable": true,
       "source": "original_vector"
     },
@@ -1817,7 +1817,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Neutrale gedachten",
+      "recommended_usage": "Neutral thoughts",
       "editable": true,
       "source": "original_vector"
     },
@@ -1861,7 +1861,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Zachte ontspannen gedachten",
+      "recommended_usage": "Soft, relaxed thoughts",
       "editable": true,
       "source": "original_vector"
     },
@@ -1905,7 +1905,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Drukke gedachten",
+      "recommended_usage": "Crowded thoughts",
       "editable": true,
       "source": "original_vector"
     },
@@ -1949,7 +1949,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Onzekere innerlijke stem",
+      "recommended_usage": "Uncertain inner voice",
       "editable": true,
       "source": "original_vector"
     },
@@ -1993,7 +1993,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Droom en fantasie",
+      "recommended_usage": "Dreams and fantasy",
       "editable": true,
       "source": "original_vector"
     },
@@ -2037,7 +2037,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Herinnering of flashback",
+      "recommended_usage": "Memory or flashback",
       "editable": true,
       "source": "original_vector"
     },
@@ -2081,7 +2081,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Verliefdheid en verlangen",
+      "recommended_usage": "Romance and longing",
       "editable": true,
       "source": "original_vector"
     },
@@ -2125,7 +2125,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Onrust en onzekerheid",
+      "recommended_usage": "Unease and uncertainty",
       "editable": true,
       "source": "original_vector"
     },
@@ -2169,7 +2169,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Schrik of paniek in gedachten",
+      "recommended_usage": "Alarm or panic in thought",
       "editable": true,
       "source": "original_vector"
     },
@@ -2213,7 +2213,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Verwarring en desoriëntatie",
+      "recommended_usage": "Confusion and disorientation",
       "editable": true,
       "source": "original_vector"
     },
@@ -2257,7 +2257,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Verdriet en teleurstelling",
+      "recommended_usage": "Sadness and disappointment",
       "editable": true,
       "source": "original_vector"
     },
@@ -2301,7 +2301,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Ingehouden innerlijke woede",
+      "recommended_usage": "Suppressed inner anger",
       "editable": true,
       "source": "original_vector"
     },
@@ -2345,7 +2345,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Warmte, spanning en opwinding",
+      "recommended_usage": "Warmth, tension and excitement",
       "editable": true,
       "source": "original_vector"
     },
@@ -2389,7 +2389,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Schaamte of ongemak",
+      "recommended_usage": "Shame or discomfort",
       "editable": true,
       "source": "original_vector"
     },
@@ -2433,7 +2433,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Literaire innerlijke monoloog",
+      "recommended_usage": "Literary inner monologue",
       "editable": true,
       "source": "original_vector"
     },
@@ -2477,7 +2477,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Verfijnde klassieke gedachte",
+      "recommended_usage": "Refined classical thought",
       "editable": true,
       "source": "original_vector"
     },
@@ -2521,7 +2521,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Beschadigde herinnering",
+      "recommended_usage": "Damaged memory",
       "editable": true,
       "source": "original_vector"
     },
@@ -2565,7 +2565,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Vage of vervagende gedachte",
+      "recommended_usage": "Vague or fading thought",
       "editable": true,
       "source": "original_vector"
     },
@@ -2609,7 +2609,7 @@
         "ink_roughness": 0.08,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Gedachten die elkaar opvolgen",
+      "recommended_usage": "A sequence of thoughts",
       "editable": true,
       "source": "original_vector"
     },
@@ -2653,7 +2653,7 @@
         "ink_roughness": 0.19,
         "tail_curve": 0.4
       },
-      "recommended_usage": "Afgebroken gedachten",
+      "recommended_usage": "Interrupted thoughts",
       "editable": true,
       "source": "original_vector"
     },
@@ -2754,7 +2754,7 @@
         "ink_roughness": 0.32,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Expressieve dialoog met onregelmatige penseelrand",
+      "recommended_usage": "Expressive dialogue with an irregular brush outline",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -2851,7 +2851,7 @@
         "ink_roughness": 0.32,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Lange fijne, organisch doorlopende spreekstaart",
+      "recommended_usage": "Long, fine, organically flowing speech tail",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -2944,7 +2944,7 @@
         "ink_roughness": 0.16,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Natuurlijk gekrabbelde dialoog en zachte stem",
+      "recommended_usage": "Naturally scribbled dialogue and a soft voice",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3037,7 +3037,7 @@
         "ink_roughness": 0.32,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Vloeiende, sierlijke gebogen staart",
+      "recommended_usage": "Smooth, graceful curved tail",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3080,7 +3080,7 @@
         "ink_roughness": 0.32,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Bevende stem, spanning en aarzeling",
+      "recommended_usage": "Trembling voice, tension and hesitation",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3173,7 +3173,7 @@
         "ink_roughness": 0.16,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Halfover transparante ballon met onderbroken rand",
+      "recommended_usage": "Semi-transparent balloon with a broken outline",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3262,7 +3262,7 @@
         "ink_roughness": 0.16,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Zachte, bijna doorschijnende fluistervorm",
+      "recommended_usage": "Soft, almost translucent whisper",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3355,7 +3355,7 @@
         "ink_roughness": 0.32,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Zwakke uitgesproken woorden met scheve, hangende rand",
+      "recommended_usage": "Weakly spoken words with a crooked, drooping outline",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3398,7 +3398,7 @@
         "ink_roughness": 0.32,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Kreet met aan de rechterzijde uitschietende contour",
+      "recommended_usage": "Cry with an outline bursting out to the right",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3441,7 +3441,7 @@
         "ink_roughness": 0.32,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Stervormige geschreeuwde tekst met scherpe splinters",
+      "recommended_usage": "Star-shaped shouted text with sharp splinters",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3484,7 +3484,7 @@
         "ink_roughness": 0.32,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Zachte aanloop die uitbarst in hoekige nadruk",
+      "recommended_usage": "Gentle build-up bursting into angular emphasis",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3527,7 +3527,7 @@
         "ink_roughness": 0.32,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Ruwe papierachtige speech met beschadigde rand",
+      "recommended_usage": "Rough, paper-like speech with a damaged outline",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3620,7 +3620,7 @@
         "ink_roughness": 0.16,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Horizontale lange handgetekende dialogen",
+      "recommended_usage": "Long, horizontal hand-drawn dialogue",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3663,7 +3663,7 @@
         "ink_roughness": 0.32,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Nerveuze uitroep met langgerekte staart",
+      "recommended_usage": "Nervous exclamation with an elongated tail",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3752,7 +3752,7 @@
         "ink_roughness": 0.16,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Lichte handgetekende gedachten met zachte vulling",
+      "recommended_usage": "Light hand-drawn thoughts with soft fill",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3795,7 +3795,7 @@
         "ink_roughness": 0.16,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Onvaste of fragmentarische herinnering",
+      "recommended_usage": "Unsteady or fragmented memory",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3838,7 +3838,7 @@
         "ink_roughness": 0.32,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Zware, turbulente interne monoloog",
+      "recommended_usage": "Heavy, turbulent inner monologue",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3927,7 +3927,7 @@
         "ink_roughness": 0.16,
         "tail_curve": 0.65
       },
-      "recommended_usage": "Halftransparante dagdroom",
+      "recommended_usage": "Semi-transparent daydream",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3963,7 +3963,7 @@
         "sfx_style": "brush",
         "rotation": -13
       },
-      "recommended_usage": "Groot schuin penseelwoord",
+      "recommended_usage": "Large angled brush lettering",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -3999,7 +3999,7 @@
         "sfx_style": "tall",
         "rotation": -5
       },
-      "recommended_usage": "Smalle hoge geschreeuwde letters",
+      "recommended_usage": "Narrow, tall shouted letters",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -4035,7 +4035,7 @@
         "sfx_style": "outline",
         "rotation": -11
       },
-      "recommended_usage": "Hol getekende letters met zwarte omtrek",
+      "recommended_usage": "Hollow lettering with a black outline",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -4071,7 +4071,7 @@
         "sfx_style": "scratch",
         "rotation": -15
       },
-      "recommended_usage": "Ruige nerveuze letterrand",
+      "recommended_usage": "Rough, nervous letter edges",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -4107,7 +4107,7 @@
         "sfx_style": "whisper",
         "rotation": 5
       },
-      "recommended_usage": "Gedempte donkerroze zachte letters",
+      "recommended_usage": "Soft, muted dark-pink lettering",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -4143,7 +4143,7 @@
         "sfx_style": "heavy",
         "rotation": -8
       },
-      "recommended_usage": "Zware hoofdletters met krachtige outline",
+      "recommended_usage": "Heavy capitals with a bold outline",
       "editable": true,
       "source": "original_procedural_ink_v2_1"
     },
@@ -4180,7 +4180,7 @@
         "rotation": -7,
         "sfx_style": "outline"
       },
-      "recommended_usage": "Plotse alarmtoon of schok",
+      "recommended_usage": "Sudden alarm or jolt",
       "editable": true,
       "source": "original_vector_v2_2"
     },
@@ -4217,7 +4217,7 @@
         "rotation": -10,
         "sfx_style": "whisper"
       },
-      "recommended_usage": "Echo, wegstervend geluid, fluisterende reflectie",
+      "recommended_usage": "Echo, fading sound or whispered reflection",
       "editable": true,
       "source": "original_vector_v2_2"
     },
@@ -4254,7 +4254,7 @@
         "rotation": -18,
         "sfx_style": "brush"
       },
-      "recommended_usage": "Snelle impact of zwiepende actie",
+      "recommended_usage": "Fast impact or sweeping action",
       "editable": true,
       "source": "original_vector_v2_2"
     },
@@ -4291,7 +4291,7 @@
         "rotation": 0,
         "sfx_style": "heavy"
       },
-      "recommended_usage": "Diepe dreun, gerommel, zware impact",
+      "recommended_usage": "Deep thud, rumble or heavy impact",
       "editable": true,
       "source": "original_vector_v2_2"
     },
@@ -4328,7 +4328,7 @@
         "rotation": 4,
         "sfx_style": "tall"
       },
-      "recommended_usage": "Verticale uitroep of plots besef",
+      "recommended_usage": "Vertical exclamation or sudden realization",
       "editable": true,
       "source": "original_vector_v2_2"
     },
@@ -4365,7 +4365,7 @@
         "rotation": -6,
         "sfx_style": "scratch"
       },
-      "recommended_usage": "Kwetsbaar, nerveus, krassend geluid",
+      "recommended_usage": "Fragile, nervous, scratchy sound",
       "editable": true,
       "source": "original_vector_v2_2"
     }

@@ -16,7 +16,7 @@ Try a hard browser refresh (Ctrl+Shift+R in Chrome on Windows) after restarting 
 
 ## No preview appears
 
-Connect a valid IMAGE output first. Test with a normal Load Image node and a selected image. Press **↻ Laad aangesloten afbeelding** again.
+Connect a valid IMAGE output first. Test with a normal Load Image node and a selected image. Press **↻ Load connected image** again.
 
 For a calculated IMAGE without an available preview, the editor may request permission for a targeted execution. Cancel if you do not want to run those upstream dependencies. Alternatively, generate and save the image first, then feed it to Load Image.
 
@@ -26,7 +26,7 @@ The internal node ID and preset IDs were deliberately retained. The public relea
 
 ## My layout is not saved after reopening
 
-Click **Opslaan in node** before leaving the editor, and then save the actual ComfyUI workflow. Export JSON as an additional independent backup of important layouts.
+Click **Save to node** before leaving the editor, and then save the actual ComfyUI workflow. Export JSON as an additional independent backup of important layouts.
 
 ## The text in the result looks different from the preview
 
@@ -36,12 +36,12 @@ The frontend and backend may use different installed font files or fallback font
 
 The node exposes the lettering image and coverage mask separately. Use the appropriate alpha or mask-compositing workflow; the standard IMAGE output by itself is not a guarantee of an alpha channel.
 
-## Known limitations of v2.4.9
+## Known limitations
 
-- Editor controls include Dutch interface labels; this wiki provides English explanations.
+- The editor uses English interface labels.
 - The optional browser integration can use a reduced preview. Final output is rendered from the input tensor.
 - Advanced per-glyph hand lettering and automatic word-level emphasis are not fully implemented.
-- The standalone renderer and JavaScript test suites passed in release preparation. Full interactive ComfyUI/PyTorch integration on a user's actual installation has not yet been verified as part of that test run.
+- The standalone renderer and JavaScript test suites passed in release preparation. The maintainer confirmed v2.8.3 works in their ComfyUI installation.
 
 ## Report a problem
 

@@ -4,7 +4,7 @@
 
 The in-browser editor keeps the image and the editable lettering separate. Artwork is the background; each lettering object has its own layout, properties and layer position.
 
-Most editor controls use Dutch labels in v2.4.9. The translations below are included to help English-speaking users.
+The editor uses English controls and labels throughout.
 
 ## Info and support
 
@@ -20,7 +20,7 @@ Open **ⓘ Info** on the node or in the editor toolbar. It shows a quick-start g
 | Layers | Select and change each element's stacking order |
 | Toolbar | Zoom, import/export layouts, undo/redo, save or cancel |
 
-Choose a presentation theme such as **Valhalla · Sepia** or **Classic · Zwart-wit** if preferred. The editor theme is not an effect applied to your output.
+Choose a presentation theme such as **Valhalla · Sepia** or **Classic · Black and white** if preferred. The editor theme is not an effect applied to your output.
 
 ## Select, move and resize
 
@@ -30,12 +30,16 @@ For rotatable effects and lettered SFX, use the rotation controls/handle; holdin
 
 Use **Fit** to fit your artwork to the canvas. The editor has zoom controls and a scrollable stage. On the node preview, use the mouse wheel to zoom and the middle mouse button to pan.
 
+## Component-editable vector effects
+
+Drag a VECTOR gallery tile directly onto the image or click it to insert. Select the effect: the yellow rotation handle and corner resize control transform the whole object. Gold diamonds move components; select one and reshape the blue nodes. Shift-drag a gold diamond if it overlaps a blue node. Shift-drag the orange square to reposition independent text. The Properties panel also offers component selection, added strokes/shapes, duplicate/delete/reset, fill mode, line weight, smooth/angular paths, opacity and separate typography controls.
+
 ## Manage elements and layers
 
-- **⧉ Kopieer als nieuw** — duplicate the selected object with a new identity.
-- **Kopieer** — copy an object into the editor's internal clipboard.
-- **Plak als nieuw** — paste an independently editable copy.
-- **Verwijder** — delete the selected object or active tail/bend when applicable.
+- **⧉ Duplicate** — duplicate the selected object with a new identity.
+- **Copy** — copy an object into the editor's internal clipboard.
+- **Paste as new** — paste an independently editable copy.
+- **Delete** — delete the selected object or active tail/bend when applicable.
 - Move layers forward or backward to control which elements overlap others.
 
 The layer list represents the stacking order from back to front. Copying an object is useful when you want a consistent balloon design across a panel.
@@ -56,8 +60,8 @@ Object copy, paste, duplicate and delete shortcuts are not intercepted while typ
 
 ## Save and reuse layouts
 
-- **Opslaan in node** saves the current layout to the node. Save the ComfyUI workflow afterward.
-- **Annuleren** closes the editor without applying the current editing session.
+- **Save to node** saves the current layout to the node. Save the ComfyUI workflow afterward.
+- **Cancel** closes the editor without applying the current editing session.
 - **Export JSON** exports the layout separately.
 - **Import JSON** loads a compatible layout; review its placement against the current image before saving.
 
@@ -68,3 +72,15 @@ The `layout_json` format uses the stable `width1000` coordinate system — the r
 - [Tail geometry and merged contours](Balloons-and-Tails)
 - [Typography, opacity and effect styles](Styles-and-Effects)
 - [Final rendering versus preview](Workflows-and-Outputs)
+
+### Free lettering
+
+**Aa · Free lettering** adds a separate text-only layer. The start/middle/end sizing controls are independent of the shape presets. Drag blue points to reshape the path, double-click the yellow guide to insert a point, right-click a point to remove it, and Shift-drag a glyph to reposition it. Select a letter in the properties panel for further adjustments.
+
+### Free lettering background shapes (v2.8.1)
+
+Choose **Background shape** under **Background & outline**: None, Follow letter contours (expanded glyph silhouettes), or Follow path contour (continuous rounded ribbon with variable width along the full editable spline, including spaces). Both modes preserve the independently adjustable fill, margin, border and opacity. Individual letter offsets do not move the path.
+
+**Pointed path ends (v2.8.2):** drag the orange S/E diamonds to sharpen either end independently, without moving the lettering or the blue path points. Right-click a diamond, drag it back inward, or use the Round start/end controls to reset.
+
+**Direct contour resize (v2.8.3):** drag either magenta handle around a visible letter to resize it without reflowing the other glyphs. Its local path-contour width follows. Right-click to reset that glyph. Orange end tips have curved tangent shoulders and independent outline opacity; Tip curvature adjusts the transition (0 restores straight tips).

@@ -6,7 +6,7 @@
 
 Valhalla Speech Studio is a standalone custom node for adding speech balloons, thought balloons, narration, captions, sound effects and expressive symbols to existing images. Build and revise your lettering visually, without regenerating the artwork.
 
-**Current documented version: 2.4.9**
+**Current documented version: 2.8.3**
 
 ## Getting started
 
@@ -23,6 +23,7 @@ Valhalla Speech Studio is a standalone custom node for adding speech balloons, t
 |---|---|
 | Integrated studio | Visual editor inside the existing ComfyUI browser tab |
 | Editable vector library | 90 speech, thought, caption/narration and lettered SFX presets |
+| Editable vector effects | 84 original component-editable SFX, action, motion, emotion and expression vectors |
 | Raster effect library | 131 SFX, action, motion, emotion and symbol assets |
 | Flexible lettering | Movable tails, bend points, merged contours, opacity and typography |
 | Three outputs | Composite image, lettering layer and lettering mask |

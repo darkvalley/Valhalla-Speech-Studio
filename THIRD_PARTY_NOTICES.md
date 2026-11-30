@@ -7,9 +7,11 @@ Its MIT notice is reproduced below to preserve applicable attribution for any re
 
 ## Graphic assets
 
-The public Valhalla Speech Studio library includes 90 original procedural vector presets and 131 original raster effects. Of the raster effects, 113 were independently redrawn for the first public release and 18 are retained from the original procedural effect expansion. No graphics from the four unverified private-development source sheets are distributed in this repository. Legacy asset IDs are retained for workflow compatibility; the art is visually different.
+The public Valhalla Speech Studio library includes 218 original procedural vector presets (90 lettering presets and 128 vector effects) and 131 original raster effects. Of the raster effects, 113 were independently redrawn for the first public release and 18 are retained from the original procedural effect expansion. No graphics from the four unverified private-development source sheets are distributed in this repository. Legacy asset IDs are retained for workflow compatibility; the art is visually different.
 
-The new raster effects are produced by `tools/generate_original_assets.py`. It renders lettering using the installed DejaVu Sans font; font files are not redistributed. See [DejaVu Fonts license](https://dejavu-fonts.github.io/License.html).
+The 116 base vector effects (including 32 new expression designs in v2.8.0) are defined by original source code in `tools/generate_vector_effect_library.py`, which builds new shapes from independently authored coordinate paths, seeded geometric constructions and elementary comic conventions. The resulting coordinate data is in `web/assets/effect_library.json`. The 12 additional Motion Designer presets and the 18 upgraded motion constructions are authored in the editor JavaScript. No reference images, stock art, extracted outlines, tracing, watermarked artwork or font files are included. The original effect definitions are distributed with the project's MIT license. This provenance statement is not a legal warranty of non-infringement.
+
+The existing raster effects are produced by `tools/generate_original_assets.py`. It renders lettering using the installed DejaVu Sans font; font files are not redistributed. See [DejaVu Fonts license](https://dejavu-fonts.github.io/License.html).
 
 ## Speech-Bubble-Layer license
 

@@ -34,11 +34,11 @@ Merging is useful for connected speech, extended dialogue and groups of overlapp
 2. Select one balloon.
 3. Find **Merge Balloons** in the inspector.
 4. Choose the overlapping target from the selector.
-5. Click **⛓ Merge geselecteerde ballonnen** (Merge selected balloons).
+5. Click **⛓ Merge selected balloons**.
 
 The result is a combined silhouette rather than two outlines crossing through one another. The merged group remains editable: the component bodies, texts and tails remain independent. The group shares the first balloon's fill and fill opacity; every member keeps its own exterior contour style and opacity. Use the shared fill-opacity control from any selected group member.
 
-To separate the group, select one of its members and press **↶ Unmerge groep** (Unmerge group).
+To separate the group, select one of its members and press **↶ Unmerge group**.
 
 **Tip:** The older linked-balloon/connecting-strip option is separate from a true contour merge. Use merge for overlapping shapes; use a connecting strip for a linked appearance.
 
@@ -68,3 +68,9 @@ For real rendered examples of ink, whisper, shout and caption styles, see [Style
 ## Readability tips
 
 Leave room around the dialogue, keep tails clearly associated with the intended speaker, and avoid crossing tails through important artwork where possible. Plan balloon positions in the natural reading order of the page before fine-tuning the lettering.
+
+
+## Seamless connected balloons (v2.8.0)
+
+For non-overlapping speech or thought balloons, select **Connected balloon →**. The connection is part of one filled silhouette, without crossbars at its mouths. Drag purple **S / T** handles along the source / target contours, or **M** to move both together. Width is an independent property; moving handles never changes it. Reset connector anchors or undo to restore the prior placement. The group shares its first balloon's fill, while text, tails and individual outline controls remain editable.
+
