@@ -1,6 +1,6 @@
 # Valhalla Speech Studio
 
-![Valhalla Speech Studio](assets/banner.svg)
+![Valhalla Speech Studio](assets/banner.png)
 
 A standalone comic-lettering studio inside ComfyUI. Add editable speech and thought balloons, captions, narration, sound effects and expressive symbols to finished images without regenerating the source pixels.
 

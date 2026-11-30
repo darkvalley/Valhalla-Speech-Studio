@@ -1,4 +1,4 @@
-![Valhalla Speech Studio](https://raw.githubusercontent.com/darkvalley/Valhalla-Speech-Studio/main/assets/banner.svg)
+![Valhalla Speech Studio](https://raw.githubusercontent.com/darkvalley/Valhalla-Speech-Studio/main/assets/banner.png)
 
 # Welcome to Valhalla Speech Studio
 
