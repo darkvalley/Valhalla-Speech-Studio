@@ -27,7 +27,7 @@ vm.runInNewContext(source,context);
 assert.equal(extension.name,'Valhalla.SpeechStudio');
 assert.equal(vm.runInContext('ASSET_BASE',context),'http://127.0.0.1:8188/extensions/CustomInstallFolder/');
 assert.equal(vm.runInContext('assetUrl({file:"web/assets/styles/test.png"})',context),'http://127.0.0.1:8188/extensions/CustomInstallFolder/assets/styles/test.png');
-assert.equal(vm.runInContext('EMPTY.library',context),'Valhalla Speech Studio v2.4.7');
+assert.equal(vm.runInContext('EMPTY.library',context),'Valhalla Speech Studio v2.4.9');
 const oldTitle={type:'TheEmpireComicLettering',title:'The Empire | Comic Lettering'};
 const customTitle={type:'TheEmpireComicLettering',title:'My custom panel'};
 const otherNode={type:'OtherNode',title:'The Empire | Comic Lettering'};
@@ -50,7 +50,8 @@ const def={prototype:{}};
     setDirtyCanvas(){},
   });
   node.onNodeCreated();
-  assert.equal(widgets.length,2);
+  assert.equal(widgets.length,3);
+  assert(widgets.some(w=>w.name==='ⓘ Info'&&w.serialize===false&&w.options.serialize===false));
   assert(widgets.some(w=>w.name.includes("Open Speech Studio Editor")));
   assert(!widgets.some(w=>w.name.includes("Preview 100%")));
   assert.equal(custom.length,1);

@@ -7,13 +7,18 @@ import { V2_LIB_PATH, legacyPreset, upgradeElement, tailHandles, inkContours, in
 // Stable node ID for workflows created before the rebrand.
 const CLASS = "TheEmpireComicLettering";
 const DISPLAY_NAME = "Valhalla Speech Studio";
-const EMPTY = { version: 2, library: "Valhalla Speech Studio v2.4.7", coordinate_system: "width1000", elements: [] };
+const STUDIO_VERSION = "2.4.9";
+const KOFI_URL = "https://ko-fi.com/darkvalley";
+const FEATURE_REQUEST_URL = "https://ko-fi.com/c/f6d9423b8b";
+const INFO_BUTTON_NAME = "ⓘ Info";
+const EMPTY = { version: 2, library: `${DISPLAY_NAME} v${STUDIO_VERSION}`, coordinate_system: "width1000", elements: [] };
 const STYLES = {
   empire: { fill: "#f6eedc", stroke: "#50352a", color: "#32251f", font: "serif" },
   classic: { fill: "#ffffff", stroke: "#171717", color: "#151515", font: "sans" },
 };
 let cssInjected = false;
 let currentlyOpen = false;
+let activeInfo = null;
 // Monotonic revisions invalidate composed node previews after async assets load.
 let ASSET_REVISION = 0;
 let VECTOR_REVISION = 0;
@@ -128,6 +133,24 @@ function styleOnce() {
     .tecl-btn:disabled{opacity:.4;cursor:default}
     .tecl-btn.tecl-primary{background:#286e78;color:#fff;border-color:#59a6a5;font-weight:650}
     .tecl-btn.tecl-accent{background:#644e38;border-color:#927253}
+    .tecl-info-backdrop{position:fixed;inset:0;z-index:100010;background:#101217d9;display:grid;place-items:center;padding:16px;box-sizing:border-box;font-family:system-ui,Segoe UI,Arial,sans-serif;color:#eae3d8;letter-spacing:normal}
+    .tecl-info-panel{width:min(100%,680px);max-height:90vh;overflow:auto;overscroll-behavior:contain;background:#24272e;border:1px solid #816d50;border-radius:12px;box-shadow:0 22px 80px #000c;box-sizing:border-box}
+    .tecl-info-header{display:flex;align-items:flex-start;gap:20px;justify-content:space-between;padding:20px 22px;background:#302c28;border-bottom:1px solid #796547}
+    .tecl-info-header h2{margin:0;color:#f6dfb2;font-size:21px;line-height:1.25}
+    .tecl-info-header p{color:#c3b495;margin:6px 0 0;font-size:13px}
+    .tecl-info-body{padding:18px 22px 22px;font-size:14px;line-height:1.55}
+    .tecl-info-body h3{color:#f0d1a0;font-size:15px;margin:19px 0 6px}
+    .tecl-info-body p{margin:6px 0 12px}
+    .tecl-info-body ol,.tecl-info-body ul{margin:6px 0;padding-left:24px}
+    .tecl-info-body li{margin:4px 0}
+    .tecl-info-meta{color:#bdb6ab;font-size:12px}
+    .tecl-info-section{padding:13px 15px;background:#32302c;border:1px solid #716047;border-radius:8px;margin-top:12px}
+    .tecl-info-section h3{margin:0 0 5px}
+    .tecl-info-section p{margin:5px 0 9px}
+    .tecl-info-link{display:inline-flex;max-width:100%;align-items:center;gap:7px;padding:9px 13px;font-weight:650;line-height:1.35;border-radius:7px;border:1px solid #ac8d59;background:#5c4930;color:#fff0d3;text-decoration:none;box-sizing:border-box;overflow-wrap:anywhere}
+    .tecl-info-link:hover{background:#725b3b;color:#fff7e7}
+    .tecl-info-docs{color:#e5ca97}
+    .tecl-info-panel a:focus-visible,.tecl-info-panel button:focus-visible{outline:2px solid #f3cc82;outline-offset:3px}
     .tecl-body{display:grid;grid-template-columns:290px minmax(0,1fr) 280px;min-height:0;flex:1}
     .tecl-left,.tecl-right{padding:12px;overflow-y:auto;background:#252a32}
     .tecl-left{border-right:1px solid #404751}
@@ -191,6 +214,82 @@ function styleOnce() {
   document.head.append(tag);
 }
 
+// One shared, read-only help dialog for the graph node and the editor.
+// The editor stays mounted, with its unsaved layout and undo history untouched.
+function showSpeechStudioInfo(opener=null){
+  if(typeof document==="undefined"||!document.body)return;
+  if(activeInfo){activeInfo.closeButton.focus();return activeInfo.close;}
+  styleOnce();
+  const previousFocus=opener||document.activeElement;
+  const owner=opener?.closest?.(".tecl-modal")||null;
+  const previousInert=owner?.inert||false;
+  const overlay=document.createElement("div");overlay.className="tecl-info-backdrop";
+  overlay.innerHTML=`
+    <section class="tecl-info-panel" role="dialog" aria-modal="true" aria-labelledby="tecl-info-title" aria-describedby="tecl-info-description">
+      <header class="tecl-info-header">
+        <div><h2 id="tecl-info-title">Valhalla Speech Studio</h2><p>v${STUDIO_VERSION} · Comic lettering for ComfyUI</p></div>
+        <button class="tecl-btn" type="button" data-info-close aria-label="Close information">Close ×</button>
+      </header>
+      <div class="tecl-info-body">
+        <p id="tecl-info-description">Add editable speech and thought balloons, captions, narration, sound effects and expressive symbols to finished artwork without regenerating the source image.</p>
+        <h3>Quick start</h3>
+        <ol>
+          <li>Connect an IMAGE and click <strong>Laad aangesloten afbeelding</strong> to load the input preview.</li>
+          <li>Open the Speech Studio editor and choose a style from the asset library.</li>
+          <li>Drag and resize objects; move each tail tip and attachment independently. Right-click to add a tail, double-click a tail to add a bend point.</li>
+          <li>Merge overlapping balloons, adjust the fill and outline opacity independently, or rotate effects. Save the layout to the node, then save the workflow.</li>
+          <li>Run the workflow for the final composite, separate lettering layer and lettering mask.</li>
+        </ol>
+        <h3>Editing shortcuts</h3>
+        <p>Scroll to zoom · Ctrl+Z / Ctrl+Y: undo / redo · Ctrl+D: duplicate · Ctrl+C / Ctrl+V: copy / paste · Delete: remove selected element, tail or bend.</p>
+        <p><a class="tecl-info-docs" href="https://github.com/darkvalley/Valhalla-Speech-Studio/wiki" target="_blank" rel="noopener noreferrer">Read the illustrated Wiki ↗</a></p>
+        <p><strong>Conceived and created by Werner de Jong (Darkvalley).</strong><br>Free to use — MIT License. © 2026 Darkvalley.</p>
+        <section class="tecl-info-section" aria-label="Support the creator">
+          <h3>Support the creator</h3>
+          <p>If you enjoy using Speech Studio, coffee tips are always welcome. :)</p>
+          <a class="tecl-info-link" href="${KOFI_URL}" target="_blank" rel="noopener noreferrer">Buy me a coffee on Ko-fi ↗</a>
+        </section>
+        <section class="tecl-info-section" aria-label="Feature requests">
+          <h3>Feature requests &amp; custom changes</h3>
+          <p>Have an idea for a new feature, an improvement or a custom change? Submit your request through my Ko-fi commissions page.</p>
+          <a class="tecl-info-link" href="${FEATURE_REQUEST_URL}" target="_blank" rel="noopener noreferrer">Request a custom change on Ko-fi ↗</a>
+          <p class="tecl-info-meta">Support and requests are entirely optional. This node remains free to use under the MIT License.</p>
+        </section>
+      </div>
+    </section>`;
+  const panel=overlay.querySelector(".tecl-info-panel");
+  const closeButton=overlay.querySelector("[data-info-close]");
+  function close(restoreFocus=true){
+    if(activeInfo?.overlay!==overlay)return;
+    document.removeEventListener("keydown",onInfoKeydown,true);
+    overlay.remove();
+    activeInfo=null;
+    if(owner)owner.inert=previousInert;
+    if(restoreFocus&&previousFocus?.isConnected)previousFocus.focus?.({preventScroll:true});
+  }
+  function onInfoKeydown(event){
+    // Stop editor and graph shortcuts while the help content has focus.
+    // Enter on a link or button keeps its native default behavior.
+    event.stopImmediatePropagation();
+    if(event.key==="Escape"){event.preventDefault();close();return;}
+    if(event.key==="Tab"){
+      const focusable=Array.from(panel.querySelectorAll("a[href],button:not([disabled])"));
+      const first=focusable[0],last=focusable[focusable.length-1],current=document.activeElement;
+      if(!focusable.includes(current)||(event.shiftKey&&current===first)||(!event.shiftKey&&current===last)){
+        event.preventDefault();(event.shiftKey?last:first)?.focus();
+      }
+    }
+  }
+  activeInfo={overlay,owner,close,closeButton};
+  if(owner)owner.inert=true;
+  closeButton.addEventListener("click",()=>close());
+  overlay.addEventListener("click",event=>{if(event.target===overlay)close();});
+  document.body.append(overlay);
+  document.addEventListener("keydown",onInfoKeydown,true);
+  closeButton.focus({preventScroll:true});
+  return close;
+}
+
 function num(v, fallback, min, max) {
   const n = Number(v);
   return Number.isFinite(n) ? Math.max(min, Math.min(max, n)) : fallback;
@@ -199,7 +298,7 @@ function parseLayout(value) {
   try {
     const x = JSON.parse(String(value || ""));
     if (!x || !Array.isArray(x.elements)) return structuredClone(EMPTY);
-    return { version: 2, library: "Valhalla Speech Studio v2.4.7", coordinate_system: "width1000", elements: x.elements.filter(e => e && typeof e === "object" && ["speech","thought","narration","caption","sfx","stamp"].includes(e.kind)).slice(0,150) };
+    return { version: 2, library: `${DISPLAY_NAME} v${STUDIO_VERSION}`, coordinate_system: "width1000", elements: x.elements.filter(e => e && typeof e === "object" && ["speech","thought","narration","caption","sfx","stamp"].includes(e.kind)).slice(0,150) };
   } catch { return structuredClone(EMPTY); }
 }
 function getWidget(node, name) { return node.widgets?.find(w => w.name === name); }
@@ -379,7 +478,7 @@ function fresh(kind, yMax, style) {
   const o = {...positions[kind]};
   o.y = Math.max(10, Math.min(o.y, yMax-80));
   if (kind === "sfx") {o.font_size=68;o.color=style==="classic"?"#ffffff":"#c99f65";o.stroke=style==="classic"?"#151515":"#35271e";o.rotation=-12;}
-  const item={ id, kind, ...o, ...s, stroke_width:2.6, opacity:1, fill_opacity:1, ink_roughness:.12, tail_curve:.4, rotation:kind==="sfx"?-12:0, speaker:"", visible:true };
+  const item={ id, kind, ...o, ...s, stroke_width:2.6, opacity:1, fill_opacity:1, outline_opacity:1, ink_roughness:.12, tail_curve:.4, rotation:kind==="sfx"?-12:0, speaker:"", visible:true };
   if(["speech","thought","narration","caption"].includes(kind)) {
     const presetId=kind==="speech"?"speech_classic_oval":kind==="thought"?"thought_classic_cloud":kind==="narration"?"caption_box_empire":"caption_box_classic";
     item.preset_id=presetId;
@@ -503,7 +602,7 @@ function mergedInkBitmap(group){
   // Cache only ink geometry, not text; drag and resizing invalidate naturally.
   const key=JSON.stringify(group.map(e=>[e.id,e.kind,e.x,e.y,e.w,e.h,e.preset_id,e.lobes,e.amplitude,
     e.ink_style,e.ink_roughness,e.tail_x,e.tail_y,e.tail2_x,e.tail2_y,e.tail3_x,e.tail3_y,
-    e.tail_points,e.tail_width,e.tail_curve,e.trail_count,e.fill,e.stroke,e.stroke_width,e.opacity,e.fill_opacity,e.outline_style]));
+    e.tail_points,e.tail_width,e.tail_curve,e.trail_count,e.fill,e.stroke,e.stroke_width,e.opacity,e.fill_opacity,e.outline_opacity,e.outline_style]));
   if(MERGED_INK_CACHE.has(key))return MERGED_INK_CACHE.get(key);
   const shapes=[],points=[];
   for(const e of group){
@@ -535,7 +634,7 @@ function mergedInkBitmap(group){
   }
   const maskPixels=mctx.getImageData(0,0,width,height).data;
   const master=group[0],fill=rgb(master.fill,'#f6eedc');
-  const opacity=num(master.opacity,1,0,1),fillOpacity=num(master.fill_opacity,1,0,1);
+  const opacity=num(master.opacity,1,0,1),fillOpacity=num(master.fill_opacity??presetFor(master)?.defaults?.fill_opacity??1,1,0,1);
   const widest=Math.max(0,...group.map(e=>num(e.stroke_width,2.6,0,40)));
   const radius=Math.max(1,Math.min(18,Math.round(widest)+2));
   const probes=[[radius,0],[-radius,0],[0,radius],[0,-radius],
@@ -609,9 +708,13 @@ function drawElement(ctx,e,onAssetLoad,suppressBalloonShape=false){
   }else if(!suppressBalloonShape&&["speech","thought","narration","caption"].includes(e.kind)){
     const preset=presetFor(e);
     if(preset)renderInkPreset(ctx,e,preset);
-    else if(e.kind==="narration"||e.kind==="caption"){
-      rr(ctx,e.x,e.y,e.w,e.h,8);ctx.fill();ctx.stroke();
-    }else{bubblePath(ctx,e,e.kind==="speech");ctx.fill();ctx.stroke();}
+    else{
+      if(e.kind==="narration"||e.kind==="caption")rr(ctx,e.x,e.y,e.w,e.h,8);
+      else bubblePath(ctx,e,e.kind==="speech");
+      const fa=num(e.fill_opacity??1,1,0,1),oa=num(e.outline_opacity??1,1,0,1);
+      if(fa>0){ctx.save();ctx.globalAlpha*=fa;ctx.fill();ctx.restore();}
+      if(oa>0){ctx.save();ctx.globalAlpha*=oa;ctx.stroke();ctx.restore();}
+    }
   }
   if(e.kind==="stamp"){ctx.restore();return;}
   if(String(e.text||"").trim()){
@@ -687,19 +790,37 @@ function drawConnections(ctx,elements){
     const points=connectionCurve(endpoints.start,endpoints.end,element.connector_curve??.22);
     const outer=Math.max(6,Number(element.connector_width??18)+(Number(element.stroke_width??2.6)*2));
     const inner=Math.max(3,Number(element.connector_width??18));
-    ctx.save();
-    ctx.globalAlpha*=num(element.opacity,1,0,1);
-    ctx.lineCap='round';ctx.lineJoin='round';
-    ctx.beginPath();points.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));
-    ctx.strokeStyle=element.stroke||'#50352a';ctx.lineWidth=outer;ctx.stroke();
-    ctx.beginPath();points.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));
-    ctx.strokeStyle=element.fill||'#f6eedc';ctx.lineWidth=inner;ctx.stroke();
-    ctx.restore();
+    const opacity=num(element.opacity??1,1,0,1),
+      fillAlpha=num(element.fill_opacity??presetFor(element)?.defaults?.fill_opacity??1,1,0,1),
+      outlineAlpha=num(element.outline_opacity??1,1,0,1);
+    if(!opacity||(!fillAlpha&&!outlineAlpha))continue;
+    const trace=(c,width,color,alpha)=>{
+      c.globalAlpha=alpha;c.lineWidth=width;c.strokeStyle=color;
+      c.beginPath();points.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.stroke();
+    };
+    // Draw the connector offscreen, so cutting out the transparent core
+    // never erases the source image or other lettering.
+    const pad=Math.ceil(outer)+2;
+    const x=Math.floor(Math.min(...points.map(p=>p[0])))-pad,
+      y=Math.floor(Math.min(...points.map(p=>p[1])))-pad,
+      w=Math.ceil(Math.max(...points.map(p=>p[0])))-x+pad,
+      h=Math.ceil(Math.max(...points.map(p=>p[1])))-y+pad;
+    if(w<1||h<1||w>6000||h>6000)continue;
+    const layer=document.createElement('canvas');layer.width=w;layer.height=h;
+    const c=layer.getContext('2d');if(!c)continue;
+    c.translate(-x,-y);c.lineCap='round';c.lineJoin='round';
+    if(outlineAlpha>0){
+      trace(c,outer,element.stroke||'#50352a',outlineAlpha);
+      c.globalCompositeOperation='destination-out';trace(c,inner,'#000',1);
+      c.globalCompositeOperation='source-over';
+    }
+    if(fillAlpha>0)trace(c,inner,element.fill||'#f6eedc',fillAlpha);
+    ctx.save();ctx.globalAlpha*=opacity;ctx.drawImage(layer,x,y);ctx.restore();
   }
 }
 
 function openEditor(node){
-  if(currentlyOpen) return;
+  if(currentlyOpen||activeInfo) return;
   currentlyOpen = true;styleOnce();
   const w = getWidget(node,"layout_json");
   if(!w){currentlyOpen=false;window.alert("Lettering widget not found. Restart ComfyUI and reload the node.");return;}
@@ -714,6 +835,7 @@ function openEditor(node){
         <button class="tecl-btn" data-act="import">Import JSON</button>
         <button class="tecl-btn" data-act="export">Export JSON</button>
         <span class="tecl-spacer"></span><span class="tecl-state">Bewerkt binnen ComfyUI · geen popup</span>
+        <button class="tecl-btn tecl-accent" type="button" data-act="info" title="Usage instructions, license, support and feature requests" aria-label="Info — help and support">ⓘ Info</button>
         <button class="tecl-btn" data-act="cancel">Annuleren</button>
         <button class="tecl-btn tecl-primary" data-act="save">Opslaan in node</button>
       </div>
@@ -939,9 +1061,10 @@ function openEditor(node){
       if(typ==="select"){for(const [value,caption] of opts.options||[]){const option=document.createElement("option");option.value=value;option.textContent=caption;input.append(option);}}
       else if(typ!=="textarea")input.type=typ;
       if(opts.min!=null)input.min=opts.min;if(opts.max!=null)input.max=opts.max;if(opts.step!=null)input.step=opts.step;
-      input.value=e[key]??opts.defaultValue??"";
+      const owner=opts.owner||e;
+      input.value=owner[key]??opts.defaultValue??"";
       input.dataset.teclField=key;
-      const valueNote=(key==="fill_opacity"||key==="opacity")?document.createElement("small"):null;
+      const valueNote=(key==="fill_opacity"||key==="outline_opacity"||key==="opacity")?document.createElement("small"):null;
       if(valueNote){valueNote.style.cssText="display:inline-block;margin:4px 0 0;color:#b7c8d3;font-variant-numeric:tabular-nums";valueNote.textContent=`${Math.round(Number(input.value)*100)}%`;}
       let committed=false;
       const ensure=()=>{if(!committed){commitUndo();committed=true;}};
@@ -950,7 +1073,7 @@ function openEditor(node){
           const preset=VECTOR_BY_ID.get(input.value);
           if(preset)applyNewPresetStyle(e,preset);
           requestAnimationFrame(()=>{if(modal.isConnected)properties();});
-        }else e[key]=typ==="number"||typ==="range"?Number(input.value):input.value;
+        }else owner[key]=typ==="number"||typ==="range"?Number(input.value):input.value;
         if(key==="rotation"){
           for(const peer of target.querySelectorAll('[data-tecl-field="rotation"]')){
             if(peer!==input)peer.value=String(e.rotation??0);
@@ -996,7 +1119,7 @@ function openEditor(node){
         const section=document.createElement('div');section.className='tecl-merge-controls';
         const title=document.createElement('strong');title.textContent='Merge Balloons';section.append(title);
         const explanation=document.createElement('small');explanation.textContent=group
-          ? `Samengevoegd: ${group.length} ballonnen · tekst en pijlen blijven los; kleur/contour volgt de eerste ballon.`
+          ? `Samengevoegd: ${group.length} ballonnen · tekst en pijlen blijven los; vulling volgt de eerste ballon; contoureigenschappen blijven per ballon instelbaar.`
           : 'Sleep twee ballonnen over elkaar. Kies daarna met welke je de contour wilt samenvoegen.';
         section.append(explanation);
         if(candidates.length){
@@ -1044,19 +1167,30 @@ function openEditor(node){
       }
       append(quick);
     }
+    const opacityQuick=(owner,key,zeroLabel)=>{
+      const row=document.createElement("div");row.className="tecl-quick";
+      for(const [label,value] of [[zeroLabel,0],["25%",.25],["50%",.5],["Vol",1]]){
+        const button=document.createElement("button");button.className="tecl-btn";button.style.cssText="padding:5px 7px;font-size:11px";
+        button.textContent=label;button.type="button";button.onclick=()=>{commitUndo();owner[key]=value;properties();draw();};row.append(button);
+      }
+      return row;
+    };
     append(field("Tekstkleur", "color","color"));
     if(e.kind!=="sfx"&&e.kind!=="stamp"){
       append(field("Vulling · kleur", "fill","color"));
-      append(field("Vulling dekking · achtergrond zichtbaar van 0% tot 100%","fill_opacity","range",{min:0,max:1,step:.05,defaultValue:presetFor(e)?.defaults?.fill_opacity??1}));
-      const opacityPresets=document.createElement("div");opacityPresets.className="tecl-quick";
-      for(const [label,value] of [["Doorzichtig",0],["25%",.25],["50%",.5],["Vol",1]]){
-        const button=document.createElement("button");button.className="tecl-btn";button.style.cssText="padding:5px 7px;font-size:11px";
-        button.textContent=label;button.type="button";button.onclick=()=>{commitUndo();e.fill_opacity=value;properties();draw();};opacityPresets.append(button);
-      }
-      append(opacityPresets);
+      const group=mergeGroups(data.elements).find(members=>members.some(member=>member.id===e.id));
+      // A merged silhouette has one shared fill, while every member keeps
+      // its own outline. Editing its fill on ANY selected member works.
+      const fillOwner=group?.[0]||e;
+      append(field(group?"Vulling groep · dekking":"Vulling dekking","fill_opacity","range",{min:0,max:1,step:.05,defaultValue:presetFor(fillOwner)?.defaults?.fill_opacity??1,owner:fillOwner}));
+      append(opacityQuick(fillOwner,"fill_opacity","Geen vulling"));
     }
     append(field("Contour", "stroke","color"),field("Lijndikte", "stroke_width","number",{min:0,max:40,step:.5}));
-    if(["speech","thought","caption","narration"].includes(e.kind))append(field("Contouropmaak","outline_style","select",{options:[["preset","Volg vectorstijl"],["solid","Vaste lijn"],["dashed","Stippellijn"],["broken","Onderbroken lijn"]],defaultValue:e.outline_style||'preset'}));
+    if(["speech","thought","caption","narration"].includes(e.kind)){
+      append(field("Contour dekking","outline_opacity","range",{min:0,max:1,step:.05,defaultValue:1}));
+      append(opacityQuick(e,"outline_opacity","Geen contour"));
+      append(field("Contouropmaak","outline_style","select",{options:[["preset","Volg vectorstijl"],["solid","Vaste lijn"],["dashed","Stippellijn"],["broken","Onderbroken lijn"]],defaultValue:e.outline_style||'preset'}));
+    }
     append(field("Hele element dekking (inclusief contour en tekst)","opacity","range",{min:0,max:1,step:.05}));
     if(["speech","thought","caption","narration"].includes(e.kind)){
       const ink=presetFor(e);
@@ -1256,11 +1390,12 @@ function openEditor(node){
   Promise.all([ensureAssets(),ensureVectorLibrary()]).then(()=>{
     if(!modal.isConnected)return;
     data.elements.forEach(e=>upgradeElement(e,VECTOR_BY_ID));
-    data.version=2;data.library="Valhalla Speech Studio v2.4.7";
+    data.version=2;data.library=`${DISPLAY_NAME} v${STUDIO_VERSION}`;
     refresh();renderGallery();
   });
   function actions(action){
     const i=data.elements.findIndex(e=>e.id===chosen);
+    if(action==="info"){showSpeechStudioInfo(modal.querySelector('[data-act="info"]'));return;}
     if(action==="fit"){fitEditor();return;}
     if(action==="plus"){applyZoom(displayZoom*1.2);return;}
     if(action==="minus"){applyZoom(displayZoom/1.2);return;}
@@ -1299,7 +1434,7 @@ function openEditor(node){
       a.href=url;a.download="Valhalla_Speech_Studio_layout.json";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);return;
     }
     if(action==="save"){
-      data.version=2;data.library="Valhalla Speech Studio v2.4.7";
+      data.version=2;data.library=`${DISPLAY_NAME} v${STUDIO_VERSION}`;
       w.value=JSON.stringify(data);
       w.callback?.(w.value);
       node.properties ||= {};node.properties.tecl_layout_version=1;
@@ -1525,7 +1660,7 @@ function openEditor(node){
   };
   const endDrag=()=>{if(!drag)return;drag=null;refresh();};canvas.onpointerup=endDrag;canvas.onpointercancel=endDrag;
   function onKeydown(evt){
-    if(!modal.isConnected)return;
+    if(!modal.isConnected||activeInfo)return;
     if(evt.key==="Escape"){evt.preventDefault();actions("cancel");return;}
     const typing=["INPUT","TEXTAREA","SELECT"].includes(document.activeElement?.tagName);
     if((evt.ctrlKey||evt.metaKey)&&evt.key.toLowerCase()==="z"){evt.preventDefault();actions(evt.shiftKey?"redo":"undo");return;}
@@ -1542,7 +1677,7 @@ function openEditor(node){
     if(!typing&&(evt.key==="Delete"||evt.key==="Backspace")){evt.preventDefault();actions("delete");}
   }
   document.addEventListener("keydown",onKeydown,true);
-  function close(){document.removeEventListener("keydown",onKeydown,true);modal.remove();currentlyOpen=false;}
+  function close(){if(activeInfo?.owner===modal)activeInfo.close(false);document.removeEventListener("keydown",onKeydown,true);modal.remove();currentlyOpen=false;}
   refresh();fitEditor();
 }
 
@@ -1805,6 +1940,8 @@ app.registerExtension({
         if(widget.element)widget.element.style.display="none";if(widget.inputEl)widget.inputEl.style.display="none";}
       this.addWidget("button","✎ Open Speech Studio Editor",null,()=>openEditor(this),{serialize:false});
       this.addWidget("button","↻ Laad aangesloten afbeelding",null,()=>loadAttachedInput(this),{serialize:false});
+      const infoWidget=this.addWidget("button",INFO_BUTTON_NAME,null,()=>showSpeechStudioInfo(),{serialize:false});
+      if(infoWidget){infoWidget.serialize=false;infoWidget.options ||= {};infoWidget.options.serialize=false;infoWidget.tooltip="Usage instructions, license, support and feature requests";}
       this._teclNodeZoom=1;
       this._teclNodePan={x:0,y:0};
       const node=this;

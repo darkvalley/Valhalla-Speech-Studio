@@ -6,7 +6,7 @@
 
 Valhalla Speech Studio is a standalone custom node for adding speech balloons, thought balloons, narration, captions, sound effects and expressive symbols to existing images. Build and revise your lettering visually, without regenerating the artwork.
 
-**Current documented version: 2.4.7**
+**Current documented version: 2.4.9**
 
 ## Getting started
 

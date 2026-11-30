@@ -1,4 +1,4 @@
-# Valhalla Speech Studio v2.4.7 — rebranding
+# Valhalla Speech Studio v2.4.9 — Info-knoppen, onafhankelijke vulling en contour
 
 **ComfyUI custom node** voor niet-generatieve speech balloons, thoughts, caption bars en sound effects. Deze release is een **drop-in rebranding** van The Empire Comic Lettering v2.4.7. Er zijn **geen nieuwe nodes, modellen of externe Python-dependencies** nodig.
 
@@ -42,7 +42,11 @@
 
 De eerdere **113 rastereffecten** (12 SFX-stempels, 36 action effects en 65 expressiesymbolen) blijven aanwezig. De oude 63 PNG-speechballonnen blijven verwijderd.
 
-De huidige v2.4.7 bevat **90 bewerkbare vectorpresets** en **131 rastereffecten/symbolen**.
+De huidige v2.4.9 bevat **90 bewerkbare vectorpresets** en **131 rastereffecten/symbolen**.
+
+## Info en ondersteuning
+
+Klik op **ⓘ Info** op de node of in de bovenste balk van de editor. Hier vind je uitleg, de Wiki, de MIT-licentie, [Ko-fi](https://ko-fi.com/darkvalley) en [aanvragen voor een custom wijziging](https://ko-fi.com/c/f6d9423b8b). Het sluiten van Info bewaart je nog niet opgeslagen editorbewerkingen.
 
 ## Gebruik in de editor
 
@@ -51,7 +55,7 @@ De huidige v2.4.7 bevat **90 bewerkbare vectorpresets** en **131 rastereffecten/
 3. Klik op **Open Speech Studio Editor**. Alle bewerkingen blijven in dezelfde ComfyUI-tab.
 4. Kies links `Speech`, `Thought`, `Captions` of `Lettered SFX`. Je kunt zoeken naar `Ink`, `Whisper`, `Shout`, `Crying`, etc.
 5. Verplaats/vergroot elementen rechtstreeks op het panel. Sleep de groene greep om de staart te richten; bij Dual/Group blijven de overige staarten zelfstandig instelbaar.
-6. Rechts onder **Vulling dekking** bepaal je hoeveel van de oorspronkelijke afbeelding door de ballon zichtbaar blijft. **Hele element dekking** beïnvloedt óók tekst en rand: gebruik die alleen als je werkelijk het volledige element wilt vervagen.
+6. Rechts onder **Vulling dekking** bepaal je hoeveel van de oorspronkelijke afbeelding door de ballon zichtbaar blijft. **Contour dekking** bepaalt onafhankelijk de zichtbaarheid van de rand en de staarten. Kies **Geen vulling** en **Geen contour** om uitsluitend de tekst te behouden. Bij een merge is de vulling gezamenlijk; de contour blijft per oorspronkelijke ballon instelbaar. **Hele element dekking** beïnvloedt óók tekst en rand: gebruik die alleen als je werkelijk het volledige element wilt vervagen.
 7. Verander eventueel `Inktstijl`, `Contour-onregelmatigheid`, `Staart: natuurlijke kromming` en `Lettertype`. De Windows-fontkeuzes `Segoe Print` en `Impact` gebruiken systeemfonts, met veilige fallbacks.
 8. Klik **Opslaan in node** en sla je ComfyUI-workflow op. Alleen als je de definitieve `image`/`lettering_layer`/`lettering_mask` outputs wilt renderen, gebruik je de normale ComfyUI Queue Prompt.
 

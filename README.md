@@ -10,7 +10,8 @@ A standalone comic-lettering studio inside ComfyUI. Add editable speech and thou
 - Built-in visual editor (no new browser tab).
 - Editable speech, thought, narration, caption and SFX layouts.
 - Independent movable balloon tails and bend points; merge, split and duplicate editable elements.
-- Adjustable outlines, fill opacity, text and effect rotation.
+- Independently adjustable fill and outline opacity, text and effect rotation.
+- Info buttons on the node and in the editor, with usage, Wiki, support and custom-change requests.
 - Output the composite image, lettering layer and lettering mask.
 - Works with any connected IMAGE; optional direct preview integration with Valhalla Local Image Browser.
 - No additional AI models required.
@@ -65,7 +66,7 @@ The project was inspired by [Speech-Bubble-Layer](https://github.com/ukr8b3g-cmy
 
 ## Support
 
-Valhalla is an independent enthusiast project. If the node is useful to you, you can support its development at [Ko-fi](https://ko-fi.com/darkvalley).
+Valhalla is an independent enthusiast project. If the node is useful to you, you can support its development at [Ko-fi](https://ko-fi.com/darkvalley). You can also [request a custom change or feature](https://ko-fi.com/c/f6d9423b8b).
 
 ## Comfy Registry publishing (maintainers)
 
@@ -73,6 +74,6 @@ The Registry package is built from this standalone repository using `pyproject.t
 
 1. In [repository Actions secrets](https://github.com/darkvalley/Valhalla-Speech-Studio/settings/secrets/actions), add `COMFYUICUSTOMNODES` with a Comfy Registry **Publishing API Key** for the `darkvalley` publisher. Do not commit the key.
 2. Open [Publish Valhalla Speech Studio to Comfy Registry](https://github.com/darkvalley/Valhalla-Speech-Studio/actions/workflows/publish-registry.yml) and select **Run workflow** on `main`.
-3. Verify the expected version (currently `2.4.7`). Leave the publication checkbox off for a dry run, or enable it to publish the approved version. The workflow runs the Python and JavaScript suites, validates Registry metadata with Comfy CLI and verifies the complete package before publishing.
+3. Verify the expected version (currently `2.4.9`). Leave the publication checkbox off for a dry run, or enable it to publish the approved version. The workflow runs the Python and JavaScript suites, validates Registry metadata with Comfy CLI and verifies the complete package before publishing.
 
 Pushes run validation only. Registry uploads are manual and require the publication checkbox and the secret. Registry versions are immutable; for subsequent releases update the manifest, changelog and expected version before publishing.

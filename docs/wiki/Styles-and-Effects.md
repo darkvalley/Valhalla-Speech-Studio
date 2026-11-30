@@ -2,7 +2,7 @@
 
 [Home](Home) · [Editor guide](Editor-Guide) · [Balloons and tails](Balloons-and-Tails)
 
-The v2.4.7 public release includes 90 editable vector presets and 131 raster effects. Vector balloons are not flattened images; raster stamps are supplied transparent image assets that can be positioned and transformed.
+The v2.4.9 release includes 90 editable vector presets and 131 raster effects. Vector balloons are not flattened images; raster stamps are supplied transparent image assets that can be positioned and transformed.
 
 ## Editable vector presets
 
@@ -30,14 +30,15 @@ These examples use the actual v2.4.7 renderer with original vector presets on an
 
 ### Fill, line and opacity
 
-Two different controls serve different purposes:
+Three independent controls serve different purposes:
 
 | Inspector label | Effect |
 |---|---|
 | Vulling dekking | Opacity of the balloon fill only (0–100%) |
+| Contour dekking | Opacity of the outline, tails, thought trails and contour decorations (0–100%) |
 | Hele element dekking | Opacity of the entire element, including outline and text |
 
-To keep a clear outline and visible lettering while showing artwork through the balloon, lower **Vulling dekking**. For a ghostly object, use **Hele element dekking** instead.
+To keep a clear outline and visible lettering while showing artwork through the balloon, lower **Vulling dekking**. Select **Geen contour** to hide the entire outline without changing the fill. Set both to 0% for text-only lettering; the fill and contour colors remain saved. In merged groups, fill opacity is shared and each member retains independent outline opacity. For a ghostly object, use **Hele element dekking** instead.
 
 ### Lettering
 

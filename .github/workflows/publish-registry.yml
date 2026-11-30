@@ -24,7 +24,7 @@ on:
       expected_version:
         description: 'Approved Registry version (must match pyproject.toml)'
         required: true
-        default: '2.4.7'
+        default: '2.4.9'
         type: string
       publish:
         description: 'Publish to Comfy Registry after all checks pass'

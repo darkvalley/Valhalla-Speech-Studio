@@ -419,7 +419,7 @@ def _ink_line(draw,points,stroke,width,line,ink,closed=True,scale=1):
             draw.line(path[i:j+1],fill=stroke,width=max(1,round(width*base_factor*mod)),joint='curve')
     else:draw.line(path,fill=stroke,width=width,joint='curve')
 
-def draw_vector(draw,item,preset,scale,fill,stroke,width):
+def draw_vector(draw,item,preset,scale,fill,stroke,width,outline_draw=None):
     shape=preset['shape'];pts=shape_points(item,preset,scale)
     # An individually chosen dotted/solid outline must override the preset,
     # just as it already does in the JavaScript editor preview.
@@ -431,6 +431,10 @@ def draw_vector(draw,item,preset,scale,fill,stroke,width):
     if line=='heavy':width=max(1,int(width*1.35))
     fill_opacity=max(0,min(1,float(item.get('fill_opacity',preset.get('defaults',{}).get('fill_opacity',1)))))
     fill_alpha=int(fill[3]*fill_opacity)
+    outline_opacity=max(0,min(1,float(item.get('outline_opacity',preset.get('defaults',{}).get('outline_opacity',1)))))
+    stroke=(*stroke[:3],int(stroke[3]*outline_opacity))
+    # Never paint a zero-alpha outline: Pillow would erase the fill beneath it.
+    ink_draw=outline_draw if outline_draw is not None else draw
     n=len(pts)
     tails=[] if item.get('kind')=='thought' else independent_tail_segments(pts,item,preset,scale)
     if fill_alpha>0:
@@ -464,22 +468,27 @@ def draw_vector(draw,item,preset,scale,fill,stroke,width):
             control=(a[0]+vx*.47+vy*.085*curve,a[1]+vy*.50-vx*.085*curve)
             paths.append([a]+_quadratic(a,tip,control,32))
         else:paths.append([t['start'],*t['path']])
-    for path in paths:_ink_line(draw,path,stroke,width,line,ink,closed=False,scale=scale)
+    if stroke[3]>0:
+        for path in paths:_ink_line(ink_draw,path,stroke,width,line,ink,closed=False,scale=scale)
     if item.get('kind')=='thought':
         for x,y,r in thought_trail(pts,item,preset,scale):
-            draw.ellipse((x-r,y-r,x+r,y+r),fill=(*fill[:3],fill_alpha) if fill_alpha else None,outline=stroke,width=width)
-    if shape.get('decoration') in ('ornate','memory'):
+            bounds=(x-r,y-r,x+r,y+r)
+            if fill_alpha:draw.ellipse(bounds,fill=(*fill[:3],fill_alpha))
+            if stroke[3]:ink_draw.ellipse(bounds,outline=stroke,width=width)
+    if stroke[3] and shape.get('decoration') in ('ornate','memory'):
         x=float(item.get('x',0))*scale;y=float(item.get('y',0))*scale
         w=float(item.get('w',320))*scale;h=float(item.get('h',154))*scale
         if shape['decoration']=='ornate':
             for xx in (x+w*.15,x+w*.85):
                 for yy in (y+h*.19,y+h*.81):
                     r=3.6*scale
-                    draw.polygon([(xx,yy-r),(xx+r,yy),(xx,yy+r),(xx-r,yy)],fill=stroke)
+                    ink_draw.polygon([(xx,yy-r),(xx+r,yy),(xx,yy+r),(xx-r,yy)],fill=stroke)
         elif shape['decoration']=='memory':
-            draw.arc((x+w*.04,y+h*.05,x+w*.96,y+h*.95),0,360,fill=stroke,width=max(1,int(width*.45)))
+            ink_draw.arc((x+w*.04,y+h*.05,x+w*.96,y+h*.95),0,360,fill=stroke,width=max(1,int(width*.45)))
     if preset['family']=='stack' and item.get('kind')=='thought':
         x=float(item['x'])*scale;y=float(item['y'])*scale
         for k in (0,1):
             px=x+(16+k*17)*scale;py=y+(13-k*9)*scale;r=(6-k*1.2)*scale
-            draw.ellipse((px-r,py-r,px+r,py+r),fill=(*fill[:3],fill_alpha) if fill_alpha else None,outline=stroke,width=max(1,int(width*.7)))
+            bounds=(px-r,py-r,px+r,py+r)
+            if fill_alpha:draw.ellipse(bounds,fill=(*fill[:3],fill_alpha))
+            if stroke[3]:ink_draw.ellipse(bounds,outline=stroke,width=max(1,int(width*.7)))

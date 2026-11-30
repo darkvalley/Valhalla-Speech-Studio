@@ -341,7 +341,9 @@ export function renderInkPreset(ctx,e,p){
   const pts=inkContours(e,p),n=pts.length;
   const tails=e.kind==='thought'?[]:inkTailAttachments(pts,e,p);
   const line=(e.outline_style&&e.outline_style!=='preset'?e.outline_style:(p.shape.line||'solid')),ink=e.ink_style||p.shape.ink_style||'clean';
-  const alpha=Math.max(0,Math.min(1,Number(e.fill_opacity??p.defaults.fill_opacity??1)));
+  const opacityValue=(value,fallback)=>Number.isFinite(Number(value))?Math.max(0,Math.min(1,Number(value))):fallback;
+  const alpha=opacityValue(e.fill_opacity??p.defaults.fill_opacity??1,1);
+  const outlineAlpha=opacityValue(e.outline_opacity??p.defaults.outline_opacity??1,1);
   ctx.save();ctx.lineJoin='round';ctx.lineCap='round';
   const original=ctx.lineWidth;
   if(line==='thin'||line==='faint')ctx.lineWidth*=.7;else if(line==='heavy')ctx.lineWidth*=1.35;
@@ -353,7 +355,7 @@ export function renderInkPreset(ctx,e,p){
     if(t.kind==='stem')continue;
     ctx.moveTo(...t.start);for(const point of t.path)ctx.lineTo(...point);ctx.closePath();
   }
-  ctx.save();ctx.globalAlpha*=alpha;ctx.fill();ctx.restore();
+  if(alpha>0){ctx.save();ctx.globalAlpha*=alpha;ctx.fill();ctx.restore();}
   const blocked=new Set();
   for(const t of tails){
     if(t.kind==='stem')continue;
@@ -379,6 +381,9 @@ export function renderInkPreset(ctx,e,p){
       paths.push([a,...inkQuad(a,tip,control,32)]);
     }else paths.push([t.start,...t.path]);
   }
+  // Scope contour alpha separately; fills and text never inherit it.
+  if(outlineAlpha>0){
+  ctx.save();ctx.globalAlpha*=outlineAlpha;
   if(line==='dashed'||line==='broken'||ink==='broken')ctx.setLineDash(line==='dashed'?[13,9]:[27,7]);
   if(['hand_ink','quill','brush','scratch'].includes(ink)&&line!=='dashed'&&line!=='broken'){
     for(const path of paths){
@@ -394,13 +399,18 @@ export function renderInkPreset(ctx,e,p){
   }else{
     ctx.beginPath();for(const path of paths){ctx.moveTo(...path[0]);for(let i=1;i<path.length;i++)ctx.lineTo(...path[i]);}ctx.stroke();
   }
-  ctx.setLineDash([]);ctx.lineWidth=original;
+  ctx.setLineDash([]);ctx.lineWidth=original;ctx.restore();
+  }
+  ctx.lineWidth=original;
   if(e.kind==='thought'){
     for(const [x,y,r] of thoughtTrail(pts,e,p)){
       ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);
-      ctx.save();ctx.globalAlpha*=alpha;ctx.fill();ctx.restore();ctx.stroke();
+      if(alpha>0){ctx.save();ctx.globalAlpha*=alpha;ctx.fill();ctx.restore();}
+      if(outlineAlpha>0){ctx.save();ctx.globalAlpha*=outlineAlpha;ctx.stroke();ctx.restore();}
     }
   }
+  if(outlineAlpha>0){
+  ctx.save();ctx.globalAlpha*=outlineAlpha;
   if(p.shape.decoration==='ornate'){
     for(const x of [e.x+e.w*.15,e.x+e.w*.85])for(const y of [e.y+e.h*.19,e.y+e.h*.81]){
       const r=3.6;ctx.beginPath();ctx.moveTo(x,y-r);ctx.lineTo(x+r,y);ctx.lineTo(x,y+r);ctx.lineTo(x-r,y);ctx.closePath();ctx.fillStyle=e.stroke||'#50352a';ctx.fill();
@@ -408,10 +418,13 @@ export function renderInkPreset(ctx,e,p){
   }else if(p.shape.decoration==='memory'){
     ctx.save();ctx.lineWidth*=.45;ctx.beginPath();ctx.ellipse(e.x+e.w/2,e.y+e.h/2,e.w*.46,e.h*.45,0,0,Math.PI*2);ctx.stroke();ctx.restore();
   }
+  ctx.restore();
+  }
   if(p.family==='stack'&&e.kind==='thought'){
     for(const [k,r] of [[0,6],[1,4.8]]){
       ctx.beginPath();ctx.arc(e.x+16+k*17,e.y+13-k*9,r,0,Math.PI*2);
-      ctx.save();ctx.globalAlpha*=alpha;ctx.fill();ctx.restore();ctx.stroke();
+      if(alpha>0){ctx.save();ctx.globalAlpha*=alpha;ctx.fill();ctx.restore();}
+      if(outlineAlpha>0){ctx.save();ctx.globalAlpha*=outlineAlpha;ctx.stroke();ctx.restore();}
     }
   }
   ctx.restore();

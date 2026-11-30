@@ -36,7 +36,7 @@ Merging is useful for connected speech, extended dialogue and groups of overlapp
 4. Choose the overlapping target from the selector.
 5. Click **⛓ Merge geselecteerde ballonnen** (Merge selected balloons).
 
-The result is a combined silhouette rather than two outlines crossing through one another. The merged group remains editable: the component bodies, texts and tails remain independent. The group's base fill and contour styling follow its first balloon, with individual contour treatment retained where supported.
+The result is a combined silhouette rather than two outlines crossing through one another. The merged group remains editable: the component bodies, texts and tails remain independent. The group shares the first balloon's fill and fill opacity; every member keeps its own exterior contour style and opacity. Use the shared fill-opacity control from any selected group member.
 
 To separate the group, select one of its members and press **↶ Unmerge groep** (Unmerge group).
 

@@ -4,7 +4,11 @@
 
 The in-browser editor keeps the image and the editable lettering separate. Artwork is the background; each lettering object has its own layout, properties and layer position.
 
-Most editor controls use Dutch labels in v2.4.7. The translations below are included to help English-speaking users.
+Most editor controls use Dutch labels in v2.4.9. The translations below are included to help English-speaking users.
+
+## Info and support
+
+Open **ⓘ Info** on the node or in the editor toolbar. It shows a quick-start guide, shortcuts, the MIT license, the illustrated Wiki, [Ko-fi support](https://ko-fi.com/darkvalley) and [custom-change requests](https://ko-fi.com/c/f6d9423b8b). Closing Info leaves the editor and unsaved changes intact.
 
 ## Workspace
 

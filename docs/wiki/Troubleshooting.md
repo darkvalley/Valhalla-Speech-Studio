@@ -36,7 +36,7 @@ The frontend and backend may use different installed font files or fallback font
 
 The node exposes the lettering image and coverage mask separately. Use the appropriate alpha or mask-compositing workflow; the standard IMAGE output by itself is not a guarantee of an alpha channel.
 
-## Known limitations of v2.4.7
+## Known limitations of v2.4.9
 
 - Editor controls include Dutch interface labels; this wiki provides English explanations.
 - The optional browser integration can use a reduced preview. Final output is rendered from the input tensor.

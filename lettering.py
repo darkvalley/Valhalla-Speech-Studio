@@ -138,7 +138,7 @@ def _parse(layout_json: str) -> list[dict]:
                 points.append(point)
             obj["tail_points"]=points
         # Optional v2.1/v2.2 controls: when absent, use the individual preset default.
-        for key, default in (("fill_opacity",1), ("ink_roughness",.12), ("tail_curve",.4), ("connector_curve", .22)):
+        for key, default in (("fill_opacity",1), ("outline_opacity",1), ("ink_roughness",.12), ("tail_curve",.4), ("connector_curve", .22)):
             if key in item:
                 obj[key] = _num(item[key], default, 0, 1)
         if "connector_width" in item:
@@ -301,7 +301,6 @@ def _quadratic_points(start, end, curve=.22, steps=20):
 def _draw_connections(overlay: Image.Image, elements: list[dict], scale: float):
     grouped = {str(member.get("id")): i for i, members in enumerate(merge_groups(elements)) for member in members}
     lookup = {str(item.get("id")): item for item in elements if isinstance(item.get("id"), str)}
-    draw = ImageDraw.Draw(overlay)
     for item in elements:
         if item.get("visible", True) is False:
             continue
@@ -332,12 +331,30 @@ def _draw_connections(overlay: Image.Image, elements: list[dict], scale: float):
             continue
         points = _quadratic_points(start, end, item.get("connector_curve", .22), 20)
         opacity = _num(item.get("opacity"), 1, 0, 1)
-        stroke = (*_hex(item.get("stroke"), "#49342c"), int(255 * opacity))
-        fill = (*_hex(item.get("fill"), "#f8f1df"), int(255 * opacity))
+        fill_opacity = _num(item.get("fill_opacity"), item_preset.get("defaults", {}).get("fill_opacity", 1), 0, 1)
+        outline_opacity = _num(item.get("outline_opacity"), 1, 0, 1)
+        if not (opacity and (fill_opacity or outline_opacity)):
+            continue
+        stroke = (*_hex(item.get("stroke"), "#49342c"), int(255 * opacity * outline_opacity))
+        fill = (*_hex(item.get("fill"), "#f8f1df"), int(255 * opacity * fill_opacity))
         outer = max(3, round((_num(item.get("connector_width"), 18, 4, 60) + _num(item.get("stroke_width"), 2.5, 0, 40) * 2) * scale))
         inner = max(1, round(_num(item.get("connector_width"), 18, 4, 60) * scale))
-        draw.line(points, fill=stroke, width=outer, joint="curve")
-        draw.line(points, fill=fill, width=inner, joint="curve")
+        # Isolate each connector: its transparent core must not erase an
+        # earlier connector, and a hidden outline must not erase its fill.
+        pad = outer + 2
+        left = max(0, math.floor(min(p[0] for p in points) - pad))
+        top = max(0, math.floor(min(p[1] for p in points) - pad))
+        right = min(overlay.width, math.ceil(max(p[0] for p in points) + pad))
+        bottom = min(overlay.height, math.ceil(max(p[1] for p in points) + pad))
+        if right <= left or bottom <= top:
+            continue
+        connector = Image.new("RGBA", (right-left, bottom-top))
+        draw = ImageDraw.Draw(connector)
+        local = [(x-left, y-top) for x,y in points]
+        if stroke[3]:
+            draw.line(local, fill=stroke, width=outer, joint="curve")
+        draw.line(local, fill=fill, width=inner, joint="curve")
+        overlay.alpha_composite(connector, (left, top))
 
 
 def _decorated_ellipse(cx,cy,rx,ry,style,tailx,taily,kind):
@@ -423,7 +440,7 @@ def _merged_silhouette(overlay: Image.Image, members: list[dict], scale: float):
             draw.ellipse((x-r-left,y-r-top,x+r-left,y+r-top), fill=255)
     master = members[0]
     opacity = _num(master.get("opacity"), 1, 0, 1)
-    fill_opacity = _num(master.get("fill_opacity"), 1, 0, 1)
+    fill_opacity = _num(master.get("fill_opacity"), resolve_preset(master).get("defaults", {}).get("fill_opacity", 1), 0, 1)
     # The fill is shared, but each visible OUTER perimeter segment retains
     # its originating balloon's dashed/solid style, color and stroke width.
     max_stroke = max(_num(member.get("stroke_width"), 2.6, 0, 40) for member in members)
@@ -494,7 +511,16 @@ def _draw_item(overlay: Image.Image, item: dict, scale: float, suppress_balloon_
     draw = ImageDraw.Draw(target)
     if not suppress_balloon_shape and not asset_drawn and kind in ("speech", "thought", "caption", "narration"):
         preset = resolve_preset(item)
-        draw_vector(draw, item, preset, scale, fill, stroke, width)
+        # A translucent contour must blend over the fill, not punch a hole
+        # through it. Keep the old/default fully opaque path unchanged.
+        outline_opacity = _num(item.get("outline_opacity"), 1, 0, 1)
+        if 0 < outline_opacity < 1:
+            outline_layer = Image.new("RGBA", overlay.size)
+            draw_vector(draw, item, preset, scale, fill, stroke, width,
+                        outline_draw=ImageDraw.Draw(outline_layer))
+            target.alpha_composite(outline_layer)
+        else:
+            draw_vector(draw, item, preset, scale, fill, stroke, width)
     if not item["text"].strip() or kind == "stamp":
         overlay.alpha_composite(target)
         return
@@ -588,7 +614,7 @@ class ValhallaSpeechStudio:
     RETURN_NAMES = ("image", "lettering_layer", "lettering_mask")
     FUNCTION = "apply_lettering"
     CATEGORY = "Valhalla/Comic"
-    DESCRIPTION = "Valhalla Speech Studio v2.4.7: editable merge of overlapping balloons, independent text and tails, connected balloons and motion/emotion FX."
+    DESCRIPTION = "Valhalla Speech Studio v2.4.9: editable merge of overlapping balloons, independent text and tails, connected balloons and motion/emotion FX."
 
     def apply_lettering(self, image, layout_json):
         batch = []
