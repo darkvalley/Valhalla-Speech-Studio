@@ -1,7 +1,20 @@
-.github/
-docs/
-tests/
-previews/
-assets/
-CHANGELOG.md
-tools/
+# Exclude repository-only files, not the runtime asset library in web/assets/.
+/.github/
+/docs/
+/tests/
+/previews/
+/tools/
+/.comfyignore
+/.gitignore
+/.git/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.zip
+.env
+.env.*
+*.key
+*.pem

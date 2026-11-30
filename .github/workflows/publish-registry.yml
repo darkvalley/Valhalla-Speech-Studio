@@ -1,0 +1,136 @@
+name: Publish Valhalla Speech Studio to Comfy Registry
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-registry.yml'
+      - '.comfyignore'
+      - 'pyproject.toml'
+      - 'README.md'
+      - 'CHANGELOG.md'
+      - 'LICENSE'
+      - 'THIRD_PARTY_NOTICES.md'
+      - '__init__.py'
+      - 'lettering.py'
+      - 'vector_geometry.py'
+      - 'web/**'
+      - 'assets/**'
+      - 'examples/**'
+      - 'tests/**'
+      - 'tools/verify_registry_archive.py'
+  workflow_dispatch:
+    inputs:
+      expected_version:
+        description: 'Approved Registry version (must match pyproject.toml)'
+        required: true
+        default: '2.4.7'
+        type: string
+      publish:
+        description: 'Publish to Comfy Registry after all checks pass'
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: valhalla-speech-studio-registry
+  cancel-in-progress: false
+
+jobs:
+  validate-and-publish:
+    if: github.repository == 'darkvalley/Valhalla-Speech-Studio' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out approved stable source
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verify release identity and changelog
+        env:
+          EXPECTED_VERSION: ${{ inputs.expected_version }}
+        run: |
+          python - <<'PY'
+          import os
+          import tomllib
+          from pathlib import Path
+          config = tomllib.loads(Path("pyproject.toml").read_text(encoding="utf-8"))
+          project = config["project"]
+          assert project["name"] == "valhalla-speech-studio"
+          assert config["tool"]["comfy"]["PublisherId"] == "darkvalley"
+          assert project["urls"]["Repository"] == "https://github.com/darkvalley/Valhalla-Speech-Studio"
+          expected = os.environ.get("EXPECTED_VERSION")
+          if expected:
+              assert project["version"] == expected, f"Expected {expected}, found {project['version']}"
+          assert f"## {project['version']}" in Path("CHANGELOG.md").read_text(encoding="utf-8").splitlines()
+          print(f"Validated release identity: {project['name']} {project['version']}")
+          PY
+
+      - name: Install test and Registry CLI dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch
+          python -m pip install numpy Pillow comfy-cli ruff
+          comfy --skip-prompt --no-enable-telemetry env
+
+      - name: Run all Python regression scripts with CPU PyTorch
+        run: |
+          set -euo pipefail
+          for test in tests/test_*.py; do
+            echo "::group::${test}"
+            python "$test"
+            echo "::endgroup::"
+          done
+
+      - name: Run JavaScript syntax and regression checks
+        run: |
+          set -euo pipefail
+          for source in web/js/*.js; do
+            node --input-type=module --check < "$source"
+          done
+          for test in tests/test_*.cjs; do
+            echo "::group::${test}"
+            node "$test"
+            echo "::endgroup::"
+          done
+
+      - name: Validate Registry metadata and security
+        run: comfy node validate
+
+      - name: Pack and verify the entire Registry archive
+        run: |
+          comfy node pack
+          python tools/verify_registry_archive.py
+
+      - name: Verify publishing credentials
+        if: github.event_name == 'workflow_dispatch' && inputs.publish
+        env:
+          REGISTRY_ACCESS_TOKEN: ${{ secrets.COMFYUICUSTOMNODES }}
+        run: |
+          if [ -z "$REGISTRY_ACCESS_TOKEN" ]; then
+            echo "::error::Set the repository secret COMFYUICUSTOMNODES to the darkvalley Registry Publishing API Key."
+            exit 1
+          fi
+
+      - name: Publish approved version to Comfy Registry
+        if: github.event_name == 'workflow_dispatch' && inputs.publish
+        env:
+          REGISTRY_ACCESS_TOKEN: ${{ secrets.COMFYUICUSTOMNODES }}
+        run: |
+          comfy node publish --token "$REGISTRY_ACCESS_TOKEN" --changelog-file CHANGELOG.md
+
+      - name: Validation only
+        if: github.event_name != 'workflow_dispatch' || !inputs.publish
+        run: echo "Preflight passed. No Registry upload was performed."

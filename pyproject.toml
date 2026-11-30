@@ -2,12 +2,16 @@
 name = "valhalla-speech-studio"
 description = "Editable comic balloons, captions, lettering and effects inside ComfyUI."
 version = "2.4.7"
+readme = "README.md"
 license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Werner de Jong" }]
+classifiers = ["Operating System :: OS Independent"]
 dependencies = []
 
 [project.urls]
 Repository = "https://github.com/darkvalley/Valhalla-Speech-Studio"
-Documentation = "https://github.com/darkvalley/Valhalla-Speech-Studio#readme"
+Documentation = "https://github.com/darkvalley/Valhalla-Speech-Studio/wiki"
 "Bug Tracker" = "https://github.com/darkvalley/Valhalla-Speech-Studio/issues"
 
 [tool.comfy]

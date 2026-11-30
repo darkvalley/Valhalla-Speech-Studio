@@ -18,6 +18,10 @@ A standalone comic-lettering studio inside ComfyUI. Add editable speech and thou
 
 ## Installation
 
+**ComfyUI Manager:** after the first Registry publication, search for `Valhalla Speech Studio` (package ID `valhalla-speech-studio`). Select the stable version, install, then restart ComfyUI. The manual Git installation below works independently of Registry availability.
+
+### Manual installation
+
 Stop ComfyUI, open its `custom_nodes` directory, then run:
 
 ```bash
@@ -43,18 +47,15 @@ Upgrading from the private **The Empire Comic Lettering** version? Back up the o
 - [Minimal Load Image workflow](examples/01_MINIMAL_LoadImage.json)
 - [Valhalla Local Image Browser workflow](examples/02_Valhalla_Local_Image_Browser.json) — requires that optional node; select a directory and image on your computer.
 - [Merged-balloon layout](examples/03_MERGED_BALLOONS_Layout.json)
+- [Merged balloons with bends](examples/04_BENT_MERGED_BALLOONS_Layout.json) — editable layout matching the rendered Wiki demonstration.
 
-See the [Dutch usage guide](docs/START_HIER.md) and [changelog](CHANGELOG.md).
+See the [illustrated Wiki](https://github.com/darkvalley/Valhalla-Speech-Studio/wiki), [Dutch usage guide](https://github.com/darkvalley/Valhalla-Speech-Studio/blob/main/docs/START_HIER.md) and [changelog](CHANGELOG.md).
 
 ## Preview
 
-![Original raster effect library](previews/valhalla_raster_gallery.jpg)
+![Speech tails with zero to three bend points](https://raw.githubusercontent.com/darkvalley/Valhalla-Speech-Studio/main/previews/speech-studio-tail-bends.png)
 
-![Editable speech balloons](previews/THE_EMPIRE_V2_Speech_and_Captions_Preview.jpg)
-
-![Hand-inked balloon gallery](previews/THE_EMPIRE_V2_1_Hand_Ink_Gallery.jpg)
-
-![Thought balloons](previews/THE_EMPIRE_V2_Thought_Preview.jpg)
+See [Balloons and tails](https://github.com/darkvalley/Valhalla-Speech-Studio/wiki/Balloons-and-Tails) and [Styles and effects](https://github.com/darkvalley/Valhalla-Speech-Studio/wiki/Styles-and-Effects) for more actual rendered examples.
 
 ## License & acknowledgements
 
@@ -65,3 +66,13 @@ The project was inspired by [Speech-Bubble-Layer](https://github.com/ukr8b3g-cmy
 ## Support
 
 Valhalla is an independent enthusiast project. If the node is useful to you, you can support its development at [Ko-fi](https://ko-fi.com/darkvalley).
+
+## Comfy Registry publishing (maintainers)
+
+The Registry package is built from this standalone repository using `pyproject.toml` and `.comfyignore`. The publisher is `darkvalley`; the package ID is `valhalla-speech-studio`. Runtime assets under `web/assets/`, the official banner, examples and license notices are retained. Development tests, tools, repository-only Wiki sources and large preview galleries are excluded.
+
+1. In [repository Actions secrets](https://github.com/darkvalley/Valhalla-Speech-Studio/settings/secrets/actions), add `COMFYUICUSTOMNODES` with a Comfy Registry **Publishing API Key** for the `darkvalley` publisher. Do not commit the key.
+2. Open [Publish Valhalla Speech Studio to Comfy Registry](https://github.com/darkvalley/Valhalla-Speech-Studio/actions/workflows/publish-registry.yml) and select **Run workflow** on `main`.
+3. Verify the expected version (currently `2.4.7`). Leave the publication checkbox off for a dry run, or enable it to publish the approved version. The workflow runs the Python and JavaScript suites, validates Registry metadata with Comfy CLI and verifies the complete package before publishing.
+
+Pushes run validation only. Registry uploads are manual and require the publication checkbox and the secret. Registry versions are immutable; for subsequent releases update the manifest, changelog and expected version before publishing.
